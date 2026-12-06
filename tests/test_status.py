@@ -29,7 +29,8 @@ def build_result():
 SOURCES = {"mccants": {"last_ok": "2026-12-05T04:00:00Z"},
            "seesat": {"last_ok": "2026-12-01T06:00:00Z"},
            "satcat": {"last_ok": "2026-12-05T04:00:00Z"}}
-FRESH = {"starlink_updated": NOW - timedelta(hours=2), "newest_set": NOW - timedelta(days=1),
+FRESH = {"starlink_updated": NOW - timedelta(hours=2), "gnss_updated": NOW - timedelta(hours=2),
+         "newest_set": NOW - timedelta(days=1),
          "newest_sighting": NOW - timedelta(days=2, hours=12)}
 DROPPED = ({"class": "low", "id": 80003, "name": "STARSHIELD UNID 80003"},
            "altitude 216.7 km outside 250-700 at 2026-12-05 06:00")
@@ -61,6 +62,14 @@ def test_starlink_row_from_its_stamp():
     assert text.count("FAILING") == 2                   # with the seesat row
     assert "| starlink (CelesTrak) | never | **FAILING** (no tle/last_updated.txt) |" in \
         render(starlink_updated=None)
+
+
+def test_gnss_row_from_its_stamp():
+    assert "| gnss (CelesTrak) | 2026-12-05T04:00:00Z | ok |" in render()
+    text = render(gnss_updated=NOW - timedelta(days=4, hours=1))
+    assert "| gnss (CelesTrak) | 2026-12-01T05:00:00Z | **FAILING for 4 days** |" in text
+    assert text.count("FAILING") == 2                   # with the seesat row
+    assert "| gnss (CelesTrak) | never | **FAILING** (no tle/gnss_updated.txt) |" in render(gnss_updated=None)
 
 
 def test_newest_inputs_flagged_stale():
@@ -137,11 +146,13 @@ def test_cli_status_shows_starlink_stamp_inputs_and_dropped_entries(tmp_path):
     out = tmp_path / "out"
     out.mkdir()
     (out / "last_updated.txt").write_text("2026-12-05T04:18:50Z\n")
+    (out / "gnss_updated.txt").write_text("2026-12-05T04:19:02Z\n")
     path = tmp_path / "STATUS.md"
     assert main(["starshield", "--state", str(state), "--out", str(out), "--now", CLI_NOW,
                  "--status", str(path)]) == 0
     text = path.read_text()
     assert "| starlink (CelesTrak) | 2026-12-05T04:18:50Z | ok |" in text
+    assert "| gnss (CelesTrak) | 2026-12-05T04:19:02Z | ok |" in text
     assert "| McCants set first seen | 2026-12-01T01:00:00Z | 4.2 | **STALE for 4 days** |" in text
     assert "| SeeSat-L sighting posted | never | - | **STALE** (none stored) |" in text
     assert "| 80003 | STARSHIELD UNID 80003 | altitude " in text

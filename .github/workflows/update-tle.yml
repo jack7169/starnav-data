@@ -1,4 +1,4 @@
-name: Update Starlink TLEs
+name: Update Starlink and GNSS TLEs
 
 on:
   schedule:
@@ -28,45 +28,57 @@ jobs:
       - name: Install Python dependencies
         run: pip install --require-hashes -r requirements.lock
 
-      - name: Build Starlink TLEs
-        run: |
-          set +e
-          python -m pipeline starlink --out tle/starlink.json --stamp tle/last_updated.txt
-          CODE=$?
-          set -e
-          if [ "$CODE" -eq 3 ]; then
-            echo "Source failed or returned wrong content - skipping update"
-            echo "SKIP=true" >> "$GITHUB_ENV"
-            exit 0
-          fi
-          exit "$CODE"
-
       - uses: actions/setup-node@v4
-        if: env.SKIP != 'true'
         with:
           node-version: '20'
 
       - name: Install contract test dependencies
-        if: env.SKIP != 'true'
         run: npm ci --prefix tests/contract
 
-      - name: Contract check with satellite.js
-        if: env.SKIP != 'true'
+      # Each list is built and checked on its own, so one list's failure never holds back the other.
+      # Exit code 3: the source failed or answered with the wrong content; the list keeps its file.
+      # Any other failure (validation, the satellite.js contract) also keeps the committed file and
+      # fails the job after the commit step.
+      - name: Build and contract-check the TLE lists
         run: |
           mkdir -p build
-          python -m pipeline contract-expect --out build/expected.json tle/starlink.json
-          node tests/contract/check.mjs build/expected.json tle/starlink.json
+          FAILED=""
+          build() {
+            name=$1 out=$2 stamp=$3
+            set +e
+            python -m pipeline "$name" --out "$out" --stamp "$stamp"
+            code=$?
+            set -e
+            if [ "$code" -eq 3 ]; then
+              echo "$name: source failed or returned wrong content - keeping the previous file"
+              return 0
+            fi
+            if [ "$code" -eq 0 ] \
+                && python -m pipeline contract-expect --out "build/$name-expected.json" "$out" \
+                && node tests/contract/check.mjs "build/$name-expected.json" "$out"; then
+              return 0
+            fi
+            echo "$name: failed (exit $code, or the contract check) - keeping the committed file" >&2
+            for f in "$out" "$stamp"; do
+              git checkout -- "$f" 2>/dev/null || rm -f "$f"
+            done
+            FAILED="$FAILED $name"
+          }
+          build starlink tle/starlink.json tle/last_updated.txt
+          build gnss tle/gnss.json tle/gnss_updated.txt
+          echo "FAILED=$FAILED" >> "$GITHUB_ENV"
 
       - name: Commit if changed
-        if: env.SKIP != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tle/starlink.json tle/last_updated.txt
+          for f in tle/starlink.json tle/last_updated.txt tle/gnss.json tle/gnss_updated.txt; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
           if git diff --staged --quiet; then
             echo "No changes"
           else
-            git commit -m "Update Starlink TLEs $(cat tle/last_updated.txt)"
+            git commit -m "Update TLEs $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             for i in 1 2 3; do
               if git pull --rebase; then
                 git push && exit 0
@@ -78,3 +90,9 @@ jobs:
             echo "Push failed after 3 attempts" >&2
             exit 1
           fi
+
+      - name: Fail if a list failed
+        if: env.FAILED != ''
+        run: |
+          echo "failed:$FAILED (see the build step's log)" >&2
+          exit 1

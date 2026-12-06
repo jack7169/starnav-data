@@ -7,6 +7,7 @@ from pipeline.jsonio import iso, parse_iso
 
 EXPECTED_SOURCES = ("mccants", "satcat", "seesat")
 STARLINK = "starlink (CelesTrak)"
+GNSS = "gnss (CelesTrak)"
 WEEKS = 8
 UNMATCHED_WINDOW = timedelta(days=30)
 
@@ -78,7 +79,14 @@ def _accuracy(result) -> list[str]:
     return out
 
 
-def _sources(sources: dict, now, starlink_updated, newest_set, newest_sighting) -> list[str]:
+def _stamp_row(name: str, stamp, filename: str, now) -> list[str]:
+    if stamp is None:
+        return [name, "never", f"**FAILING** (no tle/{filename})"]
+    age = now - stamp
+    return [name, iso(stamp), f"**FAILING for {age.days} days**" if age > SOURCE_ALERT_AGE else "ok"]
+
+
+def _sources(sources: dict, now, starlink_updated, gnss_updated, newest_set, newest_sighting) -> list[str]:
     rows = []
     for name in sorted(set(EXPECTED_SOURCES) | set(sources)):
         last_ok = (sources.get(name) or {}).get("last_ok")
@@ -88,12 +96,8 @@ def _sources(sources: dict, now, starlink_updated, newest_set, newest_sighting) 
         age = now - parse_iso(last_ok)
         flag = f"**FAILING for {age.days} days**" if age > SOURCE_ALERT_AGE else "ok"
         rows.append([name, last_ok, flag])
-    if starlink_updated is None:
-        rows.append([STARLINK, "never", "**FAILING** (no tle/last_updated.txt)"])
-    else:
-        age = now - starlink_updated
-        flag = f"**FAILING for {age.days} days**" if age > SOURCE_ALERT_AGE else "ok"
-        rows.append([STARLINK, iso(starlink_updated), flag])
+    rows.append(_stamp_row(STARLINK, starlink_updated, "last_updated.txt", now))
+    rows.append(_stamp_row(GNSS, gnss_updated, "gnss_updated.txt", now))
     out = ["## Sources", ""] + _table(["Source", "Last successful fetch", "State"], rows)
     rows = []
     for what, newest in (("McCants set first seen", newest_set),
@@ -147,13 +151,14 @@ def _unmatched(result, now) -> list[str]:
     return ["## Unmatched passes (last 30 days)", ""] + _table(["Reason", "Passes"], rows)
 
 
-def render(result, entries, sources: dict, now, *, starlink_updated, newest_set, newest_sighting,
-           dropped=()) -> str:
-    """The page. starlink_updated is the stamp in tle/last_updated.txt, newest_set and
-    newest_sighting the newest McCants first-seen and SeeSat-L posted times by now (None if
-    none), dropped the (entry, reason) pairs validation left out of the published file."""
+def render(result, entries, sources: dict, now, *, starlink_updated, gnss_updated, newest_set,
+           newest_sighting, dropped=()) -> str:
+    """The page. starlink_updated and gnss_updated are the stamps in tle/last_updated.txt and
+    tle/gnss_updated.txt, newest_set and newest_sighting the newest McCants first-seen and
+    SeeSat-L posted times by now (None if none), dropped the (entry, reason) pairs validation
+    left out of the published file."""
     lines = ["# Starshield tracks: status", "", f"Generated: {iso(now)}", ""]
     lines += _tracks(result, entries) + _dropped(dropped) + _accuracy(result)
-    lines += _sources(sources, now, starlink_updated, newest_set, newest_sighting)
+    lines += _sources(sources, now, starlink_updated, gnss_updated, newest_set, newest_sighting)
     lines += _sightings(result, now) + _unmatched(result, now)
     return "\n".join(lines).rstrip("\n") + "\n"

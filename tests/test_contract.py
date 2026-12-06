@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 from sgp4.api import Satrec
 
-from conftest import SL100001, USA354
+from conftest import COSMOS_2619, SL100001, USA354
 from pipeline.contract import expected_positions
 from pipeline.jsonio import read_json, write_json
 from pipeline.tleformat import checksum, export_lines
@@ -52,6 +52,14 @@ def test_contract_passes_for_valid_files(tmp_path):
     result = _node(expected, starlink, usa)
     assert result.returncode == 0, result.stdout + result.stderr
     assert "2 entries checked" in result.stdout
+
+
+def test_contract_passes_for_six_digit_gnss_entry(tmp_path):
+    entry = {"name": "COSMOS 2619 (713K)", "line1": COSMOS_2619[0], "line2": COSMOS_2619[1],
+             "constellation": "GLONASS", "norad_id": 100460}
+    gnss = _write(tmp_path, "g.json", entry)
+    result = _node(_expected(tmp_path, [gnss]), gnss)
+    assert result.returncode == 0, result.stdout + result.stderr
 
 
 def test_contract_fails_for_changed_orbit(tmp_path):
