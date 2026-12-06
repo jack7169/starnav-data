@@ -6,7 +6,7 @@ from sgp4.api import Satrec
 
 from pipeline import cli
 from pipeline.fetch import SourceFormatError
-from pipeline.starlink import entries_from_csv
+from pipeline.celestrak import entries_from_csv as _entries_from_csv
 from tests.conftest import SL100001, SL1048, SL30235
 
 FIX = Path(__file__).parent / "fixtures"
@@ -16,6 +16,10 @@ ROW_1048 = ("STARLINK-1048,2019-074AS,2026-11-29T00:00:02.000160,16.43092233,.00
 # STARLINK-30235's elements from commit 013133d, as a CelesTrak CSV row (see SL30235).
 ROW_30235 = ("STARLINK-30235,2023-096E,2026-11-27T12:28:39.544896,16.23784827,.0008073,42.9902,"
              "144.5677,299.4543,60.5538,0,U,57294,999,18820,.38753E-2,.10739967,.90354E-5\n")
+
+
+def entries_from_csv(text):
+    return _entries_from_csv(text, "Starlink")
 
 
 def _sample():

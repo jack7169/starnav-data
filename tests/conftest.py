@@ -11,6 +11,10 @@ USA354 = ("1 59814U 24096A   26317.75188933 0.00000000  00000-0  00000-0 0    04
           "2 59814  70.0159 296.5357 0002000 183.9225 176.0775 14.96713484    00")
 SL100001 = ("1 A0001U 26160A   26339.42525361  .00026901  00000-0  91280-3 0  9998",
             "2 A0001  70.0006 353.1368 0003444 275.1834  84.8949 15.30426717 23621")
+# COSMOS 2619 (catalogue number 100460) from its glo-ops row of 2026-12-05. CelesTrak's TLE feed
+# leaves out catalogue numbers above 99,999, so these lines exist only as we write them.
+COSMOS_2619 = ("1 A0460U 26194A   26337.09552208 -.00000056  00000-0  00000+0 0  9995",
+               "2 A0460  64.7053 308.8948 0007850 271.2054  88.7001  2.13100994   933")
 # STARLINK-1048 as published at commit 013133d of tle/starlink.json: re-entering (about 159 km),
 # its lines parse but SGP4 returns error 1 within 24 hours of the epoch.
 SL1048 = ("1 44753U 19074AS  26333.00002315  .28185248  12419-4  11902-2 0  9996",

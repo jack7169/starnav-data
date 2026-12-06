@@ -5,7 +5,9 @@ from datetime import datetime, timedelta, timezone
 UTC = timezone.utc
 USER_AGENT = "StarNav/1.2 (github.com/jack7169/starnav-data)"
 MIN_REQUEST_INTERVAL_S = 1.0; MAX_MESSAGES_PER_RUN = 40
-CELESTRAK_STARLINK_CSV = "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=csv"
+CELESTRAK_GROUP_CSV = "https://celestrak.org/NORAD/elements/gp.php?GROUP={group}&FORMAT=csv"
+CELESTRAK_STARLINK_CSV = CELESTRAK_GROUP_CSV.format(group="starlink")
+GNSS_GROUPS = (("gps-ops", "GPS"), ("glo-ops", "GLONASS"), ("galileo", "GALILEO"), ("beidou", "BEIDOU"))
 CELESTRAK_SATCAT_CSV = "https://celestrak.org/pub/satcat.csv"
 MCCANTS_ZIP = "https://www.mmccants.org/tles/classfd.zip"
 SEESAT_BASE = "https://www.satobs.org/seesat"
@@ -37,7 +39,7 @@ FALLBACK_LOW = (15.0, 15.0)
 STATION_ZERO = "9926"; STATION_WINDOW = timedelta(days=60); STATION_MIN_N = 30
 UNID_BASE = 80000; UNID_MAX = 89999
 ALT_RANGE_KM = (250.0, 700.0); EARTH_RADIUS_KM = 6378.137; EARTH_POLAR_RADIUS_KM = 6356.752   # WGS84
-MAX_OPERATIONAL_DROP = 0.10; MAX_STARLINK_DROP = 0.20
+MAX_OPERATIONAL_DROP = 0.10; MAX_STARLINK_DROP = 0.20; MAX_GNSS_DROP = 0.20   # GNSS: per constellation
 SOURCE_ALERT_AGE = timedelta(days=3)
 REPLAY_CUT = datetime(2026, 9, 15, tzinfo=UTC); REPLAY_NOW = datetime(2026, 11, 29, tzinfo=UTC)
 REPLAY_MARKS = {"0-3": (0.50, 2.0), "3-14": (0.70, 2.7), "14-60": (1.2, 3.8), "60+": (1.5, 4.2)}   # (median_s, p95_s)

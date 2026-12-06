@@ -64,6 +64,20 @@ def check_count(new: int, old: int | None, max_drop: float, what: str) -> None:
         raise ValidationError(f"{what}: count fell from {old} to {new} (limit {max_drop:.0%})")
 
 
+def check_gnss_counts(entries: list[dict], previous: list[dict] | None) -> None:
+    """Each constellation's count against the previous file's, so one constellation cannot vanish
+    behind the others."""
+    def counts(es):
+        out: dict[str, int] = {}
+        for e in es:
+            out[e.get("constellation")] = out.get(e.get("constellation"), 0) + 1
+        return out
+    new, old = counts(entries), counts(previous or [])
+    for _, constellation in config.GNSS_GROUPS:
+        check_count(new.get(constellation, 0), old.get(constellation), config.MAX_GNSS_DROP,
+                    f"GNSS {constellation}")
+
+
 def height_km(r) -> float:
     """Height above the WGS84 ellipsoid of an Earth-centred position r in km (z towards the pole):
     |r| less the ellipsoid's radius at r's geocentric latitude, a.b / sqrt((b cos)^2 + (a sin)^2)."""

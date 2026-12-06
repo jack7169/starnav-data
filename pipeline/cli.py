@@ -8,9 +8,10 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from pipeline import (astro, catalogue, config, contract, engine, history, mccants, publish, report,
-                      seesat, starlink, status, validate)
-from pipeline.config import CELESTRAK_STARLINK_CSV, MAX_BYTES, MAX_STARLINK_DROP, UTC
+from pipeline import (astro, catalogue, celestrak, config, contract, engine, gnss, history, mccants,
+                      publish, report, seesat, status, validate)
+from pipeline.config import (CELESTRAK_GROUP_CSV, CELESTRAK_STARLINK_CSV, GNSS_GROUPS, MAX_BYTES,
+                             MAX_STARLINK_DROP, UTC)
 from pipeline.fetch import Fetcher, FetchError, SourceFormatError
 from pipeline.store import CatalogueStore, SetStore, SightingStore, Sources
 from pipeline.jsonio import (iso, parse_iso, read_json, write_compact_json, write_json,
@@ -25,27 +26,62 @@ def _cmd_starlink(args) -> int:
         else:
             body = Fetcher().get(CELESTRAK_STARLINK_CSV, max_bytes=MAX_BYTES["csv"]).body
             text = body.decode("utf-8", errors="replace")
-        entries = starlink.entries_from_csv(text)
+        entries = celestrak.entries_from_csv(text, "Starlink")
     except (FetchError, SourceFormatError, OSError) as exc:
         print(f"starlink: source failed: {exc}", file=sys.stderr)
         return 3
     try:
         # A satellite re-entering within the day fails to propagate: drop it, publish the rest.
-        entries, failing = validate.check_lines(entries, now)
-        if failing:
-            print(f"starlink: dropped {len(failing)} entries that do not propagate: "
-                  + ", ".join(f"{e['name']} ({why})" for e, why in failing), file=sys.stderr)
+        entries = _propagating(entries, now, "starlink")
         old = read_json(args.out, None)
         validate.check_count(len(entries), len(old) if old else None, MAX_STARLINK_DROP, "Starlink")
     except validate.ValidationError as exc:
         print(f"starlink: validation failed: {exc}", file=sys.stderr)
         return 1
-    write_compact_json(args.out, entries, sort_keys=False)
-    stamp = Path(args.stamp)
+    _publish_list(args.out, args.stamp, entries, now)
+    return 0
+
+
+def _cmd_gnss(args, fetcher) -> int:
+    now = parse_iso(args.now) if args.now else datetime.now(UTC)
+    try:
+        if args.csv_dir:
+            texts = {g: (Path(args.csv_dir) / f"{g}.csv").read_text(encoding="utf-8", errors="replace")
+                     for g, _ in GNSS_GROUPS}
+        else:
+            fetcher = fetcher or Fetcher()
+            texts = {g: fetcher.get(CELESTRAK_GROUP_CSV.format(group=g), max_bytes=MAX_BYTES["csv"])
+                     .body.decode("utf-8", errors="replace") for g, _ in GNSS_GROUPS}
+        entries = gnss.entries(texts)
+    except (FetchError, SourceFormatError, OSError) as exc:
+        print(f"gnss: source failed: {exc}", file=sys.stderr)
+        return 3
+    try:
+        entries = _propagating(entries, now, "gnss")
+        validate.check_gnss_counts(entries, read_json(args.out, None))
+    except validate.ValidationError as exc:
+        print(f"gnss: validation failed: {exc}", file=sys.stderr)
+        return 1
+    _publish_list(args.out, args.stamp, entries, now)
+    return 0
+
+
+def _propagating(entries: list[dict], now: datetime, what: str) -> list[dict]:
+    """The entries whose lines propagate now and 24 hours later; the rest are logged."""
+    entries, failing = validate.check_lines(entries, now)
+    if failing:
+        print(f"{what}: dropped {len(failing)} entries that do not propagate: "
+              + ", ".join(f"{e['name']} ({why})" for e, why in failing), file=sys.stderr)
+    return entries
+
+
+def _publish_list(out, stamp, entries: list[dict], now: datetime) -> None:
+    """Write the element list, then its stamp: the stamp is never newer than the list."""
+    write_compact_json(out, entries, sort_keys=False)
+    stamp = Path(stamp)
     tmp = stamp.with_name(stamp.name + ".tmp")
     tmp.write_text(iso(now) + "\n", encoding="utf-8")
     os.replace(tmp, stamp)
-    return 0
 
 
 def _cmd_contract_expect(args) -> int:
@@ -134,10 +170,10 @@ def _cmd_bootstrap(args, fetcher) -> int:
     return code
 
 
-def _starlink_stamp(out: Path) -> datetime | None:
-    """The Starlink job's last update, from tle/last_updated.txt beside the published files."""
+def _stamp(path: Path) -> datetime | None:
+    """A TLE job's last update, from its stamp file beside the published files."""
     try:
-        return parse_iso((out / "last_updated.txt").read_text(encoding="utf-8").strip())
+        return parse_iso(path.read_text(encoding="utf-8").strip())
     except (OSError, ValueError):
         return None
 
@@ -169,7 +205,8 @@ def _publish_starshield(state: Path, out: Path, now: datetime, status_path: str 
         path = Path(status_path)
         path.parent.mkdir(parents=True, exist_ok=True)
         write_text(path, status.render(
-            result, entries, sources, now, starlink_updated=_starlink_stamp(out),
+            result, entries, sources, now, starlink_updated=_stamp(out / "last_updated.txt"),
+            gnss_updated=_stamp(out / "gnss_updated.txt"),
             newest_set=max((s.first_seen for s in sets if s.first_seen <= now), default=None),
             newest_sighting=max((r.posted for r in sightings if r.posted <= now), default=None),
             dropped=dropped))
@@ -224,6 +261,12 @@ def main(argv=None, fetcher=None) -> int:
     p.add_argument("--csv")
     p.add_argument("--now")
     p.set_defaults(func=_cmd_starlink)
+    p = sub.add_parser("gnss", help="rebuild the GNSS file from CelesTrak CSV")
+    p.add_argument("--out", required=True)
+    p.add_argument("--stamp", required=True)
+    p.add_argument("--csv-dir", help="read <group>.csv for each GNSS group here instead of fetching")
+    p.add_argument("--now")
+    p.set_defaults(func=lambda a: _cmd_gnss(a, fetcher))
     p = sub.add_parser("contract-expect", help="write expected positions for the satellite.js contract test")
     p.add_argument("--out", required=True)
     p.add_argument("files", nargs="+")
