@@ -1,0 +1,145 @@
+name: Update Starshield tracks
+
+on:
+  schedule:
+    - cron: '45 */2 * * *'  # Every 2 hours at :45
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'update = collect and publish (bootstraps instead while state/bootstrap.json is absent); bootstrap = backfill from public history, then publish'
+        type: choice
+        options:
+          - update
+          - bootstrap
+        default: update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90  # a bootstrap reads about 600 archive pages at one a second
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install --require-hashes -r requirements.lock
+
+      - name: Configure the bot's git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      # A scheduled run before the first bootstrap must not seed the state from McCants' current
+      # file: until state/bootstrap.json exists, every run is a bootstrap.
+      - name: Choose the mode
+        id: mode
+        env:
+          REQUESTED: ${{ inputs.mode }}
+        run: |
+          if [ "$REQUESTED" = "bootstrap" ]; then
+            echo "mode=bootstrap" >> "$GITHUB_OUTPUT"
+          elif [ ! -f state/bootstrap.json ]; then
+            echo "::notice::state/bootstrap.json is absent: running the first-run bootstrap"
+            echo "mode=bootstrap" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=update" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Collect inputs
+        if: steps.mode.outputs.mode == 'update'
+        run: python -m pipeline collect --state state
+
+      - name: Bootstrap from public history and publish
+        id: bootstrap
+        if: steps.mode.outputs.mode == 'bootstrap'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          python -m pipeline bootstrap --state state --out tle --since 2026-07-01T00:00:00Z --status STATUS.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      # Raw inputs are not published output: they are kept even if publishing fails. In bootstrap
+      # mode that is what stops a failing first run from re-crawling the archive every two hours:
+      # the backfilled inputs are pushed first, and the job fails afterwards. A bootstrap's publish
+      # has already left derived files in the tree, so the pull stashes them around the rebase.
+      - name: Commit raw inputs
+        run: |
+          for p in state/sightings state/mccants state/catalogue state/sources.json; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          if git diff --staged --quiet; then
+            echo "No new raw inputs"
+          else
+            git commit -m "Store Starshield inputs $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            for i in 1 2 3; do
+              if git pull --rebase --autostash; then
+                git push && exit 0
+              else
+                git rebase --abort || true
+              fi
+              if [ "$i" -lt 3 ]; then sleep $((i*10)); fi
+            done
+            echo "Push failed after 3 attempts" >&2
+            exit 1
+          fi
+
+      # The raw inputs are pushed above; the failure must still show on the run.
+      - name: Fail the run if the bootstrap failed
+        if: steps.mode.outputs.mode == 'bootstrap' && steps.bootstrap.outputs.code != '0'
+        run: |
+          echo "::error::bootstrap exited with code ${{ steps.bootstrap.outputs.code }}; raw inputs were kept, nothing was published"
+          exit 1
+
+      - name: Publish
+        if: steps.mode.outputs.mode == 'update'
+        run: python -m pipeline starshield --state state --out tle --status STATUS.md
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install contract test dependencies
+        run: npm ci --prefix tests/contract
+
+      - name: Contract check with satellite.js
+        run: |
+          mkdir -p build
+          python -m pipeline contract-expect --out build/expected.json tle/starshield.json
+          node tests/contract/check.mjs build/expected.json tle/starshield.json
+
+      # Reached only when publishing and the contract check succeeded.
+      - name: Commit derived state and published files
+        run: |
+          for p in state/sightings state/mccants state/catalogue state/sources.json \
+                   state/passes state/scores state/tracks.json state/bootstrap.json \
+                   tle/starshield.json tle/starshield.meta.json STATUS.md; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update Starshield tracks $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            for i in 1 2 3; do
+              if git pull --rebase; then
+                git push && exit 0
+              else
+                git rebase --abort || true
+              fi
+              if [ "$i" -lt 3 ]; then sleep $((i*10)); fi
+            done
+            echo "Push failed after 3 attempts" >&2
+            exit 1
+          fi

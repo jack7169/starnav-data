@@ -8,59 +8,73 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Fetch TLEs from CelesTrak
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install --require-hashes -r requirements.lock
+
+      - name: Build Starlink TLEs
         run: |
-          HTTP_CODE=$(curl -sf -A "StarNav/1.2 (github.com/jack7169/starnav-data)" \
-            -w "%{http_code}" \
-            "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle" \
-            -o /tmp/starlink.tle 2>/dev/null || echo "000")
-
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "CelesTrak returned HTTP $HTTP_CODE — skipping update (rate limited or error)"
-            echo "SKIP=true" >> $GITHUB_ENV
+          set +e
+          python -m pipeline starlink --out tle/starlink.json --stamp tle/last_updated.txt
+          CODE=$?
+          set -e
+          if [ "$CODE" -eq 3 ]; then
+            echo "Source failed or returned wrong content - skipping update"
+            echo "SKIP=true" >> "$GITHUB_ENV"
             exit 0
           fi
+          exit "$CODE"
 
-          # Verify we got actual TLE data (not an error page)
-          LINE_COUNT=$(wc -l < /tmp/starlink.tle)
-          if [ "$LINE_COUNT" -lt 100 ]; then
-            echo "Response too small ($LINE_COUNT lines) — likely error page, skipping"
-            echo "SKIP=true" >> $GITHUB_ENV
-            exit 0
-          fi
+      - uses: actions/setup-node@v4
+        if: env.SKIP != 'true'
+        with:
+          node-version: '20'
 
-          python3 -c "
-          import json
-          with open('/tmp/starlink.tle') as f:
-              lines = [l.strip() for l in f if l.strip()]
-          sats = []
-          for i in range(0, len(lines)-2, 3):
-              sats.append({'name': lines[i], 'line1': lines[i+1], 'line2': lines[i+2]})
-          if len(sats) < 100:
-              print(f'Only {len(sats)} sats parsed — too few, skipping')
-              exit(1)
-          with open('tle/starlink.json', 'w') as f:
-              json.dump(sats, f)
-          print(f'{len(sats)} satellites')
-          "
+      - name: Install contract test dependencies
+        if: env.SKIP != 'true'
+        run: npm ci --prefix tests/contract
 
-          date -u +%Y-%m-%dT%H:%M:%SZ > tle/last_updated.txt
+      - name: Contract check with satellite.js
+        if: env.SKIP != 'true'
+        run: |
+          mkdir -p build
+          python -m pipeline contract-expect --out build/expected.json tle/starlink.json
+          node tests/contract/check.mjs build/expected.json tle/starlink.json
 
       - name: Commit if changed
         if: env.SKIP != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tle/
+          git add tle/starlink.json tle/last_updated.txt
           if git diff --staged --quiet; then
             echo "No changes"
           else
             git commit -m "Update Starlink TLEs $(cat tle/last_updated.txt)"
-            git push
+            for i in 1 2 3; do
+              if git pull --rebase; then
+                git push && exit 0
+              else
+                git rebase --abort || true
+              fi
+              if [ "$i" -lt 3 ]; then sleep $((i*10)); fi
+            done
+            echo "Push failed after 3 attempts" >&2
+            exit 1
           fi

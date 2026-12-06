@@ -1,0 +1,18 @@
+{
+ "counts": {
+  "catalogue_rows": 160,
+  "classfd_commits": 89,
+  "first_classfd": "5e44c441c18c37bf45e8f8d1bc3457e4754d893e",
+  "last_classfd": "fb98b09a7d47c50629f04b28aa67a8fdcd6c27f0",
+  "messages": 558,
+  "months": 5,
+  "satcat_commit": "b151705d6b71b149305647210698d9119cff8aca",
+  "sets": 1499,
+  "sightings": 11849,
+  "skipped_messages": []
+ },
+ "seesat_base": "https://www.satobs.org/seesat",
+ "since": "2026-07-01T00:00:00Z",
+ "source_repo": "caelo-works/tle-mirror",
+ "until": "2026-11-28T23:59:59Z"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "starnav-data-pipeline"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.5", "sgp4==2.27", "skyfield==1.55"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["replay: end-to-end replay over the frozen fixture (slow)"]
