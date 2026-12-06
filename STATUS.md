@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-06T18:48:45.140Z
+Generated: 2026-12-06T20:48:09.513Z
 
 ## Tracks
 
@@ -28,7 +28,7 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 115 | 0.32 | 0.51 | 1.34 |
-| operational | 3-7 | 182 | 0.41 | 0.72 | 1.96 |
+| operational | 3-7 | 181 | 0.41 | 0.72 | 1.96 |
 | operational | 7-14 | 120 | 0.62 | 0.92 | 2.36 |
 | operational | 14-30 | 123 | 0.83 | 1.08 | 2.54 |
 | operational | 30-60 | 144 | 0.96 | 1.46 | 3.33 |
@@ -47,7 +47,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 115 | 0.32 | 0.59 | -0.27 |
-| 3-7 | 182 | 0.41 | 0.49 | -0.08 |
+| 3-7 | 181 | 0.41 | 0.49 | -0.08 |
 | 7-14 | 120 | 0.62 | 0.60 | +0.02 |
 | 14-30 | 123 | 0.83 | 0.89 | -0.05 |
 | 30-60 | 144 | 0.96 | 1.04 | -0.08 |
@@ -57,9 +57,9 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-06T18:48:09.204Z | ok |
+| mccants | 2026-12-06T20:47:37.291Z | ok |
 | satcat | 2026-12-06T06:48:19.809Z | ok |
-| seesat | 2026-12-06T18:48:09.204Z | ok |
+| seesat | 2026-12-06T20:47:37.291Z | ok |
 | starlink (CelesTrak) | 2026-12-06T18:20:16.650Z | ok |
 | gnss (CelesTrak) | 2026-12-06T18:20:19.467Z | ok |
 
@@ -67,8 +67,8 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-04T08:59:06Z | 2.4 | ok |
-| SeeSat-L sighting posted | 2026-12-01T18:04:55Z | 5.0 | **STALE for 5 days** |
+| McCants set first seen | 2026-12-04T08:59:06Z | 2.5 | ok |
+| SeeSat-L sighting posted | 2026-12-01T18:04:55Z | 5.1 | **STALE for 5 days** |
 
 ## Sightings
 
@@ -87,6 +87,6 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 406 |
+| no-track | 397 |
 | reduce-failed | 1 |
 | unknown-station | 1 |
