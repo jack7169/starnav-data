@@ -5626,7 +5626,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-23T16:45:23.509Z",
@@ -5637,8 +5637,8 @@
   "last_seen": "2026-11-23T17:16:17.243Z",
   "last_sighting": "2026-11-23T17:16:17.243Z",
   "name": "STARSHIELD UNID 80125",
-  "p68_s": 0.926,
-  "p95_s": 2.361,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "45bc797030a9",
   "slot": [
@@ -5831,7 +5831,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-23T16:55:00.678Z",
@@ -5842,8 +5842,8 @@
   "last_seen": "2026-11-23T17:26:04.770Z",
   "last_sighting": "2026-11-23T17:26:04.770Z",
   "name": "STARSHIELD UNID 80135",
-  "p68_s": 0.926,
-  "p95_s": 2.361,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "c0f1b64eaf02",
   "slot": [
