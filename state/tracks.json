@@ -660,7 +660,7 @@
   "status": "retired"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-23T03:44:39.143Z",
@@ -671,8 +671,8 @@
   "last_seen": "2026-11-23T04:17:59.956Z",
   "last_sighting": "2026-11-23T04:17:59.956Z",
   "name": "STARSHIELD USA 390",
-  "p68_s": 0.926,
-  "p95_s": 2.361,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "6e27e794e161",
   "slot": [
@@ -726,7 +726,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-23T03:35:01.019Z",
@@ -737,8 +737,8 @@
   "last_seen": "2026-11-23T04:08:13.838Z",
   "last_sighting": "2026-11-23T04:08:13.838Z",
   "name": "STARSHIELD USA 393",
-  "p68_s": 0.926,
-  "p95_s": 2.361,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "699d0c640367",
   "slot": [
@@ -2666,7 +2666,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-07T04:18:52.312Z",
@@ -2678,8 +2678,8 @@
   "last_seen": "2026-11-07T04:35:30.360Z",
   "last_sighting": "2026-11-07T04:35:30.360Z",
   "name": "STARSHIELD USA 488",
-  "p68_s": 1.093,
-  "p95_s": 2.545,
+  "p68_s": 1.46,
+  "p95_s": 3.335,
   "published": true,
   "set_id": "beb48f27a971",
   "slot": [
@@ -2804,7 +2804,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-07T04:28:31.381Z",
@@ -2816,8 +2816,8 @@
   "last_seen": "2026-11-07T04:45:11.597Z",
   "last_sighting": "2026-11-07T04:45:11.597Z",
   "name": "STARSHIELD USA 494",
-  "p68_s": 1.093,
-  "p95_s": 2.545,
+  "p68_s": 1.46,
+  "p95_s": 3.335,
   "published": true,
   "set_id": "b14a9e3d0fbc",
   "slot": [
@@ -3044,7 +3044,7 @@
   "status": "stale"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-23T03:47:50.188Z",
@@ -3055,8 +3055,8 @@
   "last_seen": "2026-11-23T04:21:15.197Z",
   "last_sighting": "2026-11-23T04:21:15.197Z",
   "name": "STARSHIELD USA 563",
-  "p68_s": 0.926,
-  "p95_s": 2.361,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "eaac4f663aa3",
   "slot": [
@@ -6011,7 +6011,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "low",
   "delta_s": 0.0,
   "fix": "2026-11-07T04:46:50.028Z",
