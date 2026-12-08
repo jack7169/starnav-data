@@ -110,7 +110,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-24T16:23:39.997Z",
@@ -121,8 +121,8 @@
   "last_seen": "2026-11-24T16:40:21.561Z",
   "last_sighting": "2026-11-24T16:40:21.561Z",
   "name": "STARSHIELD USA 359",
-  "p68_s": 0.917,
-  "p95_s": 2.364,
+  "p68_s": 1.093,
+  "p95_s": 2.545,
   "published": true,
   "set_id": "2242c30ff1ce",
   "slot": [
