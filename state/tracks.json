@@ -6310,7 +6310,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-25T16:14:01.117Z",
@@ -6321,8 +6321,8 @@
   "last_seen": "2026-11-25T16:14:01.117Z",
   "last_sighting": null,
   "name": "STARSHIELD UNID 80158",
-  "p68_s": 0.917,
-  "p95_s": 2.364,
+  "p68_s": 1.102,
+  "p95_s": 2.668,
   "published": true,
   "set_id": "88f0b0193048",
   "slot": [
