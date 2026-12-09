@@ -2158,7 +2158,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-27T04:33:50.188Z",
@@ -2169,8 +2169,8 @@
   "last_seen": "2026-11-27T04:33:50.188Z",
   "last_sighting": "2026-11-25T04:57:35.854Z",
   "name": "STARSHIELD USA 463",
-  "p68_s": 0.917,
-  "p95_s": 2.364,
+  "p68_s": 1.102,
+  "p95_s": 2.668,
   "published": true,
   "set_id": "393119e4c365",
   "slot": [
@@ -2577,7 +2577,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-27T04:43:27.004Z",
@@ -2588,8 +2588,8 @@
   "last_seen": "2026-11-27T04:43:27.004Z",
   "last_sighting": "2026-11-25T05:07:27.036Z",
   "name": "STARSHIELD USA 482",
-  "p68_s": 0.917,
-  "p95_s": 2.364,
+  "p68_s": 1.102,
+  "p95_s": 2.668,
   "published": true,
   "set_id": "1937d3ded593",
   "slot": [
