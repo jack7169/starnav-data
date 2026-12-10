@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-10T12:54:05.295Z
+Generated: 2026-12-10T14:49:18.098Z
 
 ## Tracks
 
@@ -57,9 +57,9 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-10T12:53:42.193Z | ok |
-| satcat | 2026-12-09T18:48:26.434Z | ok |
-| seesat | 2026-12-10T12:53:42.193Z | ok |
+| mccants | 2026-12-10T14:48:52.069Z | ok |
+| satcat | 2026-12-10T14:48:52.069Z | ok |
+| seesat | 2026-12-10T14:48:52.069Z | ok |
 | starlink (CelesTrak) | 2026-12-10T12:30:33.773Z | ok |
 | gnss (CelesTrak) | 2026-12-10T12:30:36.628Z | ok |
 
@@ -68,7 +68,7 @@ Newest input from each source (a source can answer and still bring nothing new):
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
 | McCants set first seen | 2026-12-04T08:59:06Z | 6.2 | **STALE for 6 days** |
-| SeeSat-L sighting posted | 2026-12-10T08:00:45Z | 0.2 | ok |
+| SeeSat-L sighting posted | 2026-12-10T08:00:45Z | 0.3 | ok |
 
 ## Sightings
 
