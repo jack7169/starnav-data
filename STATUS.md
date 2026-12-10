@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-10T01:03:24.846Z
+Generated: 2026-12-10T02:50:11.617Z
 
 ## Tracks
 
@@ -28,7 +28,7 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 110 | 0.31 | 0.46 | 1.30 |
-| operational | 3-7 | 161 | 0.49 | 0.78 | 2.19 |
+| operational | 3-7 | 160 | 0.49 | 0.78 | 2.19 |
 | operational | 7-14 | 113 | 0.65 | 0.95 | 2.37 |
 | operational | 14-30 | 114 | 0.79 | 1.10 | 2.72 |
 | operational | 30-60 | 140 | 0.96 | 1.47 | 3.35 |
@@ -47,7 +47,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 110 | 0.31 | 0.59 | -0.28 |
-| 3-7 | 161 | 0.49 | 0.55 | -0.06 |
+| 3-7 | 160 | 0.49 | 0.56 | -0.06 |
 | 7-14 | 113 | 0.65 | 0.65 | +0.00 |
 | 14-30 | 114 | 0.79 | 0.88 | -0.09 |
 | 30-60 | 140 | 0.96 | 1.04 | -0.08 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-10T01:03:05.591Z | ok |
+| mccants | 2026-12-10T02:49:48.504Z | ok |
 | satcat | 2026-12-09T18:48:26.434Z | ok |
-| seesat | 2026-12-10T01:03:05.591Z | ok |
-| starlink (CelesTrak) | 2026-12-10T00:44:44.347Z | ok |
-| gnss (CelesTrak) | 2026-12-10T00:44:54.819Z | ok |
+| seesat | 2026-12-10T02:49:48.504Z | ok |
+| starlink (CelesTrak) | 2026-12-10T02:29:42.785Z | ok |
+| gnss (CelesTrak) | 2026-12-10T02:29:44.587Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
 | McCants set first seen | 2026-12-04T08:59:06Z | 5.7 | **STALE for 5 days** |
-| SeeSat-L sighting posted | 2026-12-01T18:04:55Z | 8.3 | **STALE for 8 days** |
+| SeeSat-L sighting posted | 2026-12-01T18:04:55Z | 8.4 | **STALE for 8 days** |
 
 ## Sightings
 
