@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-10T02:50:11.617Z
+Generated: 2026-12-10T04:51:41.571Z
 
 ## Tracks
 
@@ -29,7 +29,7 @@ Low-class entries left out of the published file because they failed a check:
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 110 | 0.31 | 0.46 | 1.30 |
 | operational | 3-7 | 160 | 0.49 | 0.78 | 2.19 |
-| operational | 7-14 | 113 | 0.65 | 0.95 | 2.37 |
+| operational | 7-14 | 112 | 0.65 | 0.93 | 2.37 |
 | operational | 14-30 | 114 | 0.79 | 1.10 | 2.72 |
 | operational | 30-60 | 140 | 0.96 | 1.47 | 3.35 |
 | operational | 60+ | 87 | 1.31 | 1.78 | 3.64 |
@@ -48,7 +48,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | --- | --- | --- | --- | --- |
 | 0-3 | 110 | 0.31 | 0.59 | -0.28 |
 | 3-7 | 160 | 0.49 | 0.56 | -0.06 |
-| 7-14 | 113 | 0.65 | 0.65 | +0.00 |
+| 7-14 | 112 | 0.65 | 0.63 | +0.02 |
 | 14-30 | 114 | 0.79 | 0.88 | -0.09 |
 | 30-60 | 140 | 0.96 | 1.04 | -0.08 |
 | 60+ | 87 | 1.31 | 1.31 | +0.00 |
@@ -57,17 +57,17 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-10T02:49:48.504Z | ok |
+| mccants | 2026-12-10T04:51:22.731Z | ok |
 | satcat | 2026-12-09T18:48:26.434Z | ok |
-| seesat | 2026-12-10T02:49:48.504Z | ok |
-| starlink (CelesTrak) | 2026-12-10T02:29:42.785Z | ok |
-| gnss (CelesTrak) | 2026-12-10T02:29:44.587Z | ok |
+| seesat | 2026-12-10T04:51:22.731Z | ok |
+| starlink (CelesTrak) | 2026-12-10T04:26:21.748Z | ok |
+| gnss (CelesTrak) | 2026-12-10T04:26:23.767Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-04T08:59:06Z | 5.7 | **STALE for 5 days** |
+| McCants set first seen | 2026-12-04T08:59:06Z | 5.8 | **STALE for 5 days** |
 | SeeSat-L sighting posted | 2026-12-01T18:04:55Z | 8.4 | **STALE for 8 days** |
 
 ## Sightings
@@ -87,6 +87,6 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 378 |
+| no-track | 376 |
 | reduce-failed | 1 |
 | unknown-station | 1 |
