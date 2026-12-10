@@ -1034,7 +1034,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-27T17:53:45.579Z",
@@ -1045,8 +1045,8 @@
   "last_seen": "2026-11-27T17:53:45.579Z",
   "last_sighting": "2026-11-26T18:06:48.929Z",
   "name": "STARSHIELD USA 411",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "b3947f86b505",
   "slot": [
@@ -1122,7 +1122,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:59:48.696Z",
@@ -1133,8 +1133,8 @@
   "last_seen": "2026-11-26T18:15:41.933Z",
   "last_sighting": "2026-11-26T18:15:41.933Z",
   "name": "STARSHIELD USA 415",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "53b67aab8782",
   "slot": [
@@ -3198,7 +3198,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:05:19.102Z",
@@ -3209,8 +3209,8 @@
   "last_seen": "2026-11-26T17:36:12.811Z",
   "last_sighting": "2026-11-26T17:36:12.811Z",
   "name": "STARSHIELD USA 576",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "bf490a9c4a6c",
   "slot": [
@@ -3264,7 +3264,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:43:47.452Z",
@@ -3275,8 +3275,8 @@
   "last_seen": "2026-11-26T18:15:45.888Z",
   "last_sighting": "2026-11-26T18:15:45.888Z",
   "name": "STARSHIELD USA 579",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "09dbb3a9930b",
   "slot": [
@@ -3418,7 +3418,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:05:43.522Z",
@@ -3429,8 +3429,8 @@
   "last_seen": "2026-11-26T17:21:40.638Z",
   "last_sighting": "2026-11-26T17:21:40.638Z",
   "name": "STARSHIELD UNID 80008",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "67f8fe60bc47",
   "slot": [
@@ -4452,7 +4452,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T16:56:01.793Z",
@@ -4463,8 +4463,8 @@
   "last_seen": "2026-11-26T17:12:48.949Z",
   "last_sighting": "2026-11-26T17:12:48.949Z",
   "name": "STARSHIELD UNID 80067",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "2d4fdd9a9142",
   "slot": [
@@ -4945,7 +4945,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:11:44.048Z",
@@ -4956,8 +4956,8 @@
   "last_seen": "2026-11-26T17:42:47.794Z",
   "last_sighting": "2026-11-26T17:42:47.794Z",
   "name": "STARSHIELD UNID 80092",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "f363eae8ed70",
   "slot": [
@@ -5096,7 +5096,7 @@
   "status": "stale"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:02:06.603Z",
@@ -5107,8 +5107,8 @@
   "last_seen": "2026-11-26T17:33:06.593Z",
   "last_sighting": "2026-11-26T17:33:06.593Z",
   "name": "STARSHIELD UNID 80099",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "50ef9362efb7",
   "slot": [
@@ -5418,7 +5418,7 @@
   "status": "stale"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T17:40:34.768Z",
@@ -5429,8 +5429,8 @@
   "last_seen": "2026-11-26T18:12:26.234Z",
   "last_sighting": "2026-11-26T18:12:26.234Z",
   "name": "STARSHIELD UNID 80115",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "ce73f82accc6",
   "slot": [
@@ -5604,7 +5604,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-26T16:46:27.807Z",
@@ -5615,8 +5615,8 @@
   "last_seen": "2026-11-26T17:18:32.944Z",
   "last_sighting": "2026-11-26T17:18:32.944Z",
   "name": "STARSHIELD UNID 80124",
-  "p68_s": 0.932,
-  "p95_s": 2.374,
+  "p68_s": 1.091,
+  "p95_s": 2.693,
   "published": true,
   "set_id": "5eb87990f7cd",
   "slot": [
