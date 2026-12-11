@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-11T18:49:07.917Z
+Generated: 2026-12-11T20:48:49.816Z
 
 ## Tracks
 
@@ -29,7 +29,7 @@ Low-class entries left out of the published file because they failed a check:
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 109 | 0.31 | 0.45 | 1.30 |
 | operational | 3-7 | 155 | 0.49 | 0.76 | 2.03 |
-| operational | 7-14 | 109 | 0.65 | 0.93 | 2.38 |
+| operational | 7-14 | 108 | 0.65 | 0.94 | 2.38 |
 | operational | 14-30 | 106 | 0.77 | 1.13 | 2.92 |
 | operational | 30-60 | 144 | 0.96 | 1.46 | 3.33 |
 | operational | 60+ | 87 | 1.31 | 1.78 | 3.64 |
@@ -48,7 +48,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | --- | --- | --- | --- | --- |
 | 0-3 | 109 | 0.31 | 0.59 | -0.28 |
 | 3-7 | 155 | 0.49 | 0.55 | -0.06 |
-| 7-14 | 109 | 0.65 | 0.65 | +0.00 |
+| 7-14 | 108 | 0.65 | 0.68 | -0.02 |
 | 14-30 | 106 | 0.77 | 0.86 | -0.09 |
 | 30-60 | 144 | 0.96 | 1.03 | -0.07 |
 | 60+ | 87 | 1.31 | 1.31 | +0.00 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-11T18:48:44.716Z | ok |
+| mccants | 2026-12-11T20:48:28.391Z | ok |
 | satcat | 2026-12-11T12:52:43.207Z | ok |
-| seesat | 2026-12-11T18:48:44.716Z | ok |
-| starlink (CelesTrak) | 2026-12-11T18:25:44.058Z | ok |
-| gnss (CelesTrak) | 2026-12-11T18:25:46.635Z | ok |
+| seesat | 2026-12-11T20:48:28.391Z | ok |
+| starlink (CelesTrak) | 2026-12-11T20:22:02.365Z | ok |
+| gnss (CelesTrak) | 2026-12-11T20:22:05.281Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-04T08:59:06Z | 7.4 | **STALE for 7 days** |
-| SeeSat-L sighting posted | 2026-12-11T09:06:24Z | 0.4 | ok |
+| McCants set first seen | 2026-12-04T08:59:06Z | 7.5 | **STALE for 7 days** |
+| SeeSat-L sighting posted | 2026-12-11T09:06:24Z | 0.5 | ok |
 
 ## Sightings
 
