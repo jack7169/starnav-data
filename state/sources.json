@@ -584,11 +584,11 @@
  },
  "sources": {
   "mccants": {
-   "etag": "\"55fe-661ca613fd68d\"",
+   "etag": "\"5635-662559355badf\"",
    "labels": 300,
-   "last_attempt": "2026-12-11T04:50:14.004Z",
-   "last_modified": "Fri, 04 Dec 2026 08:08:23 GMT",
-   "last_ok": "2026-12-11T04:50:14.004Z"
+   "last_attempt": "2026-12-11T06:58:32.162Z",
+   "last_modified": "Fri, 11 Dec 2026 06:12:23 GMT",
+   "last_ok": "2026-12-11T06:58:32.162Z"
   },
   "satcat": {
    "etag": "\"dc31a521888dd1:0\"",
@@ -597,8 +597,8 @@
    "last_ok": "2026-12-10T14:48:52.069Z"
   },
   "seesat": {
-   "last_attempt": "2026-12-11T04:50:14.004Z",
-   "last_ok": "2026-12-11T04:50:14.004Z"
+   "last_attempt": "2026-12-11T06:58:32.162Z",
+   "last_ok": "2026-12-11T06:58:32.162Z"
   }
  }
 }
