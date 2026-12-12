@@ -2269,7 +2269,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T05:18:40.615Z",
@@ -2280,8 +2280,8 @@
   "last_seen": "2026-11-28T05:50:32.077Z",
   "last_sighting": "2026-11-28T05:50:32.077Z",
   "name": "STARSHIELD USA 468",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.965,
   "published": true,
   "set_id": "2dfcce61588c",
   "slot": [
@@ -2291,7 +2291,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T05:21:53.165Z",
@@ -2302,8 +2302,8 @@
   "last_seen": "2026-11-28T05:53:52.379Z",
   "last_sighting": "2026-11-28T05:53:52.379Z",
   "name": "STARSHIELD USA 469",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.965,
   "published": true,
   "set_id": "5c5edc8ec5e7",
   "slot": [
@@ -2467,7 +2467,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T04:43:25.340Z",
@@ -2478,8 +2478,8 @@
   "last_seen": "2026-11-28T05:14:18.322Z",
   "last_sighting": "2026-11-28T05:14:18.322Z",
   "name": "STARSHIELD USA 477",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.965,
   "published": true,
   "set_id": "038f7b85174d",
   "slot": [
@@ -3924,7 +3924,7 @@
   "status": "retired"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T05:47:09.826Z",
@@ -3935,8 +3935,8 @@
   "last_seen": "2026-11-28T06:18:17.330Z",
   "last_sighting": "2026-11-28T06:18:17.330Z",
   "name": "STARSHIELD UNID 80039",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.965,
   "published": true,
   "set_id": "8a2fe4e2831c",
   "slot": [
@@ -6461,7 +6461,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T05:41:06.428Z",
@@ -6472,8 +6472,8 @@
   "last_seen": "2026-11-28T05:58:02.600Z",
   "last_sighting": "2026-11-28T05:58:02.600Z",
   "name": "STARSHIELD UNID 80165",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.965,
   "published": true,
   "set_id": "9a2ecb8c69b9",
   "slot": [
