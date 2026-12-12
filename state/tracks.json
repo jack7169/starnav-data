@@ -66,7 +66,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-12T18:18:20.005Z",
@@ -77,8 +77,8 @@
   "last_seen": "2026-11-12T18:34:19.381Z",
   "last_sighting": "2026-11-12T18:34:19.381Z",
   "name": "STARSHIELD USA 357",
-  "p68_s": 1.143,
-  "p95_s": 2.891,
+  "p68_s": 1.461,
+  "p95_s": 3.329,
   "published": true,
   "set_id": "1c9868fb26f4",
   "slot": [
@@ -462,7 +462,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": 0.083,
   "fix": "2026-12-09T17:06:38.032Z",
@@ -473,8 +473,8 @@
   "last_seen": "2026-12-09T17:06:38.032Z",
   "last_sighting": "2026-12-09T17:06:38.032Z",
   "name": "STARSHIELD USA 375",
-  "p68_s": 0.477,
-  "p95_s": 1.304,
+  "p68_s": 0.767,
+  "p95_s": 2.151,
   "published": true,
   "set_id": "79661c249fcd",
   "slot": [
@@ -1960,7 +1960,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-12T17:14:36.741Z",
@@ -1971,8 +1971,8 @@
   "last_seen": "2026-11-12T17:31:19.648Z",
   "last_sighting": "2026-11-12T17:31:19.648Z",
   "name": "STARSHIELD USA 454",
-  "p68_s": 1.143,
-  "p95_s": 2.891,
+  "p68_s": 1.461,
+  "p95_s": 3.329,
   "published": true,
   "set_id": "0962f78787ad",
   "slot": [
@@ -1982,9 +1982,9 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
-  "delta_s": -1.451,
+  "delta_s": -1.455,
   "fix": "2026-12-09T18:09:44.001Z",
   "id": 62354,
   "labels": [
@@ -1993,8 +1993,8 @@
   "last_seen": "2026-12-09T18:09:44.001Z",
   "last_sighting": "2026-12-09T18:09:44.001Z",
   "name": "STARSHIELD USA 455",
-  "p68_s": 0.477,
-  "p95_s": 1.304,
+  "p68_s": 0.767,
+  "p95_s": 2.151,
   "published": true,
   "set_id": "d6636decb4af",
   "slot": [
@@ -2070,7 +2070,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-12T17:24:12.780Z",
@@ -2081,8 +2081,8 @@
   "last_seen": "2026-11-12T17:40:28.417Z",
   "last_sighting": "2026-11-12T17:40:28.417Z",
   "name": "STARSHIELD USA 459",
-  "p68_s": 1.143,
-  "p95_s": 2.891,
+  "p68_s": 1.461,
+  "p95_s": 3.329,
   "published": true,
   "set_id": "214799be5250",
   "slot": [
@@ -2114,7 +2114,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-12T17:17:49.920Z",
@@ -2125,8 +2125,8 @@
   "last_seen": "2026-11-12T17:34:44.996Z",
   "last_sighting": "2026-11-12T17:34:44.996Z",
   "name": "STARSHIELD USA 461",
-  "p68_s": 1.143,
-  "p95_s": 2.891,
+  "p68_s": 1.461,
+  "p95_s": 3.329,
   "published": true,
   "set_id": "2181ed69fdc4",
   "slot": [
@@ -3110,7 +3110,7 @@
   "status": "stale"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T16:40:24.628Z",
@@ -3121,8 +3121,8 @@
   "last_seen": "2026-11-28T17:11:23.359Z",
   "last_sighting": "2026-11-28T17:11:23.359Z",
   "name": "STARSHIELD USA 572",
-  "p68_s": 0.923,
-  "p95_s": 2.383,
+  "p68_s": 1.143,
+  "p95_s": 2.891,
   "published": true,
   "set_id": "94edf4491c96",
   "slot": [
@@ -3222,7 +3222,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 1.952,
+  "delta_s": 1.948,
   "fix": "2026-12-12T06:45:27.940Z",
   "id": 67489,
   "labels": [
@@ -3640,7 +3640,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -1.484,
+  "delta_s": -1.488,
   "fix": "2026-12-12T06:39:07.249Z",
   "id": 80025,
   "labels": [
@@ -3706,7 +3706,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -0.454,
+  "delta_s": -0.458,
   "fix": "2026-12-11T06:45:06.530Z",
   "id": 80028,
   "labels": [
@@ -3948,7 +3948,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -2.444,
+  "delta_s": -2.448,
   "fix": "2026-12-12T05:35:14.198Z",
   "id": 80040,
   "labels": [
@@ -5224,7 +5224,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 0.676,
+  "delta_s": 0.672,
   "fix": "2026-12-12T06:42:16.640Z",
   "id": 80105,
   "labels": [
@@ -5464,7 +5464,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -2.644,
+  "delta_s": -2.648,
   "fix": "2026-12-12T06:32:35.902Z",
   "id": 80117,
   "labels": [
@@ -5732,7 +5732,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 0.996,
+  "delta_s": 0.992,
   "fix": "2026-12-12T05:38:26.392Z",
   "id": 80130,
   "labels": [
@@ -5771,7 +5771,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "low",
   "delta_s": 0.0,
   "fix": "2026-10-13T17:33:58.353Z",
