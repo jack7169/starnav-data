@@ -473,8 +473,8 @@
   "last_seen": "2026-12-09T17:06:38.032Z",
   "last_sighting": "2026-12-09T17:06:38.032Z",
   "name": "STARSHIELD USA 375",
-  "p68_s": 0.767,
-  "p95_s": 2.151,
+  "p68_s": 0.766,
+  "p95_s": 2.185,
   "published": true,
   "set_id": "79661c249fcd",
   "slot": [
@@ -811,7 +811,7 @@
    20,
    16
   ],
-  "status": "active"
+  "status": "stale"
  },
  {
   "band": "60+",
@@ -833,7 +833,7 @@
    20,
    13
   ],
-  "status": "active"
+  "status": "stale"
  },
  {
   "band": "60+",
@@ -1984,7 +1984,7 @@
  {
   "band": "3-7",
   "class": "operational",
-  "delta_s": -1.455,
+  "delta_s": -1.458,
   "fix": "2026-12-09T18:09:44.001Z",
   "id": 62354,
   "labels": [
@@ -1993,8 +1993,8 @@
   "last_seen": "2026-12-09T18:09:44.001Z",
   "last_sighting": "2026-12-09T18:09:44.001Z",
   "name": "STARSHIELD USA 455",
-  "p68_s": 0.767,
-  "p95_s": 2.151,
+  "p68_s": 0.766,
+  "p95_s": 2.185,
   "published": true,
   "set_id": "d6636decb4af",
   "slot": [
@@ -3222,7 +3222,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 1.948,
+  "delta_s": 1.945,
   "fix": "2026-12-12T06:45:27.940Z",
   "id": 67489,
   "labels": [
@@ -3640,7 +3640,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -1.488,
+  "delta_s": -1.491,
   "fix": "2026-12-12T06:39:07.249Z",
   "id": 80025,
   "labels": [
@@ -3706,7 +3706,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -0.458,
+  "delta_s": -0.461,
   "fix": "2026-12-11T06:45:06.530Z",
   "id": 80028,
   "labels": [
@@ -3948,7 +3948,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -2.448,
+  "delta_s": -2.451,
   "fix": "2026-12-12T05:35:14.198Z",
   "id": 80040,
   "labels": [
@@ -4298,7 +4298,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-13T18:57:53.528Z",
@@ -4309,8 +4309,8 @@
   "last_seen": "2026-10-13T19:29:53.135Z",
   "last_sighting": "2026-10-13T19:29:53.135Z",
   "name": "STARSHIELD UNID 80059",
-  "p68_s": 1.461,
-  "p95_s": 3.329,
+  "p68_s": 1.907,
+  "p95_s": 3.637,
   "published": true,
   "set_id": "4e8a198dcf31",
   "slot": [
@@ -5224,7 +5224,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 0.672,
+  "delta_s": 0.669,
   "fix": "2026-12-12T06:42:16.640Z",
   "id": 80105,
   "labels": [
@@ -5464,7 +5464,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -2.648,
+  "delta_s": -2.651,
   "fix": "2026-12-12T06:32:35.902Z",
   "id": 80117,
   "labels": [
@@ -5732,7 +5732,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 0.992,
+  "delta_s": 0.989,
   "fix": "2026-12-12T05:38:26.392Z",
   "id": 80130,
   "labels": [
