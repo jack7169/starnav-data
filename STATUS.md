@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-13T16:48:52.685Z
+Generated: 2026-12-13T18:48:56.008Z
 
 ## Tracks
 
@@ -30,9 +30,9 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 0-3 | 108 | 0.31 | 0.49 | 1.31 |
 | operational | 3-7 | 134 | 0.48 | 0.73 | 2.19 |
 | operational | 7-14 | 105 | 0.66 | 0.94 | 2.39 |
-| operational | 14-30 | 104 | 0.77 | 1.14 | 2.96 |
-| operational | 30-60 | 139 | 0.96 | 1.48 | 3.36 |
-| operational | 60+ | 91 | 1.35 | 1.85 | 3.63 |
+| operational | 14-30 | 108 | 0.74 | 1.14 | 2.87 |
+| operational | 30-60 | 143 | 0.96 | 1.47 | 3.33 |
+| operational | 60+ | 92 | 1.33 | 1.82 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 3 | fallback | 15.00 | 15.00 |
 | low | 7-14 | 0 | fallback | 15.00 | 15.00 |
@@ -49,26 +49,26 @@ Operational class against McCants' file as published (same groups, median of gro
 | 0-3 | 108 | 0.31 | 0.61 | -0.30 |
 | 3-7 | 134 | 0.48 | 0.56 | -0.08 |
 | 7-14 | 105 | 0.66 | 0.71 | -0.05 |
-| 14-30 | 104 | 0.77 | 0.86 | -0.09 |
-| 30-60 | 139 | 0.96 | 1.04 | -0.08 |
-| 60+ | 91 | 1.35 | 1.35 | +0.00 |
+| 14-30 | 108 | 0.75 | 0.81 | -0.07 |
+| 30-60 | 143 | 0.96 | 1.04 | -0.08 |
+| 60+ | 92 | 1.33 | 1.33 | +0.00 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-13T16:48:32.099Z | ok |
+| mccants | 2026-12-13T18:48:32.070Z | ok |
 | satcat | 2026-12-13T06:54:38.149Z | ok |
-| seesat | 2026-12-13T16:48:32.099Z | ok |
-| starlink (CelesTrak) | 2026-12-13T16:22:24.469Z | ok |
-| gnss (CelesTrak) | 2026-12-13T16:22:27.280Z | ok |
+| seesat | 2026-12-13T18:48:32.070Z | ok |
+| starlink (CelesTrak) | 2026-12-13T18:24:08.685Z | ok |
+| gnss (CelesTrak) | 2026-12-13T18:24:10.557Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-04T08:59:06Z | 9.3 | **STALE for 9 days** |
-| SeeSat-L sighting posted | 2026-12-13T16:31:23Z | 0.0 | ok |
+| McCants set first seen | 2026-12-13T18:48:32.070Z | 0.0 | ok |
+| SeeSat-L sighting posted | 2026-12-13T18:42:23Z | 0.0 | ok |
 
 ## Sightings
 
@@ -81,12 +81,12 @@ Newest input from each source (a source can answer and still bring nothing new):
 | 2026-W47 | 2026-11-16 | 48 | 38 |
 | 2026-W48 | 2026-11-23 | 80 | 63 |
 | 2026-W49 | 2026-11-30 | 0 | 0 |
-| 2026-W50 | 2026-12-07 | 19 | 18 |
+| 2026-W50 | 2026-12-07 | 28 | 26 |
 
 ## Unmatched passes (last 30 days)
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 391 |
+| no-track | 405 |
 | reduce-failed | 1 |
 | unknown-station | 2 |
