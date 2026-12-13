@@ -3990,7 +3990,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-14T18:42:17.392Z",
@@ -4001,8 +4001,8 @@
   "last_seen": "2026-10-14T19:14:09.986Z",
   "last_sighting": "2026-10-14T19:14:09.986Z",
   "name": "STARSHIELD UNID 80042",
-  "p68_s": 1.472,
-  "p95_s": 3.331,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "9fc554a25da3",
   "slot": [
