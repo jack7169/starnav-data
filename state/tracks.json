@@ -6052,7 +6052,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-13T16:46:08.369Z",
@@ -6063,8 +6063,8 @@
   "last_seen": "2026-11-13T16:46:08.369Z",
   "last_sighting": null,
   "name": "STARSHIELD UNID 80146",
-  "p68_s": 1.144,
-  "p95_s": 2.965,
+  "p68_s": 1.482,
+  "p95_s": 3.362,
   "published": true,
   "set_id": "95817e6eeacf",
   "slot": [
