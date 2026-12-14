@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-14T01:05:41.667Z
+Generated: 2026-12-14T02:52:11.409Z
 
 ## Tracks
 
@@ -28,9 +28,9 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 108 | 0.31 | 0.49 | 1.31 |
-| operational | 3-7 | 129 | 0.47 | 0.74 | 2.19 |
+| operational | 3-7 | 127 | 0.47 | 0.73 | 2.19 |
 | operational | 7-14 | 99 | 0.72 | 1.03 | 2.40 |
-| operational | 14-30 | 108 | 0.74 | 1.14 | 2.87 |
+| operational | 14-30 | 107 | 0.75 | 1.14 | 2.89 |
 | operational | 30-60 | 143 | 0.96 | 1.47 | 3.33 |
 | operational | 60+ | 92 | 1.33 | 1.82 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
@@ -47,9 +47,9 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 108 | 0.31 | 0.61 | -0.30 |
-| 3-7 | 129 | 0.47 | 0.56 | -0.09 |
+| 3-7 | 127 | 0.47 | 0.55 | -0.08 |
 | 7-14 | 99 | 0.72 | 0.78 | -0.06 |
-| 14-30 | 108 | 0.75 | 0.81 | -0.07 |
+| 14-30 | 107 | 0.75 | 0.83 | -0.09 |
 | 30-60 | 143 | 0.96 | 1.04 | -0.08 |
 | 60+ | 92 | 1.33 | 1.33 | +0.00 |
 
@@ -57,11 +57,11 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-14T01:05:15.231Z | ok |
+| mccants | 2026-12-14T02:51:53.911Z | ok |
 | satcat | 2026-12-13T06:54:38.149Z | ok |
-| seesat | 2026-12-14T01:05:15.231Z | ok |
-| starlink (CelesTrak) | 2026-12-14T00:48:18.613Z | ok |
-| gnss (CelesTrak) | 2026-12-14T00:48:20.975Z | ok |
+| seesat | 2026-12-14T02:51:53.911Z | ok |
+| starlink (CelesTrak) | 2026-12-14T02:29:05.885Z | ok |
+| gnss (CelesTrak) | 2026-12-14T02:29:08.458Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
