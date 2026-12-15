@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-15T20:48:58.768Z
+Generated: 2026-12-15T22:48:55.942Z
 
 ## Tracks
 
@@ -28,7 +28,7 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 108 | 0.31 | 0.49 | 1.31 |
-| operational | 3-7 | 123 | 0.45 | 0.72 | 2.19 |
+| operational | 3-7 | 121 | 0.41 | 0.71 | 2.19 |
 | operational | 7-14 | 98 | 0.69 | 0.96 | 2.37 |
 | operational | 14-30 | 107 | 0.75 | 1.14 | 2.89 |
 | operational | 30-60 | 143 | 0.96 | 1.47 | 3.33 |
@@ -47,7 +47,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 108 | 0.31 | 0.61 | -0.30 |
-| 3-7 | 123 | 0.45 | 0.53 | -0.08 |
+| 3-7 | 121 | 0.41 | 0.53 | -0.12 |
 | 7-14 | 98 | 0.69 | 0.77 | -0.08 |
 | 14-30 | 107 | 0.75 | 0.83 | -0.09 |
 | 30-60 | 143 | 0.96 | 1.04 | -0.08 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-15T20:48:34.951Z | ok |
-| satcat | 2026-12-15T01:01:06.272Z | ok |
-| seesat | 2026-12-15T20:48:34.951Z | ok |
-| starlink (CelesTrak) | 2026-12-15T20:22:37.044Z | ok |
-| gnss (CelesTrak) | 2026-12-15T20:22:38.858Z | ok |
+| mccants | 2026-12-15T22:48:28.715Z | ok |
+| satcat | 2026-12-15T22:48:28.715Z | ok |
+| seesat | 2026-12-15T22:48:28.715Z | ok |
+| starlink (CelesTrak) | 2026-12-15T22:22:14.077Z | ok |
+| gnss (CelesTrak) | 2026-12-15T22:22:15.911Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-14T20:48:48.848Z | 1.0 | ok |
-| SeeSat-L sighting posted | 2026-12-13T18:42:23Z | 2.1 | ok |
+| McCants set first seen | 2026-12-14T20:48:48.848Z | 1.1 | ok |
+| SeeSat-L sighting posted | 2026-12-13T18:42:23Z | 2.2 | ok |
 
 ## Sightings
 
