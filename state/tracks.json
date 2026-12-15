@@ -528,7 +528,7 @@
   "status": "retired"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-12T16:15:49.492Z",
@@ -539,8 +539,8 @@
   "last_seen": "2026-12-12T16:31:38.041Z",
   "last_sighting": "2026-12-12T16:31:38.041Z",
   "name": "STARSHIELD USA 383",
-  "p68_s": 0.494,
-  "p95_s": 1.306,
+  "p68_s": 0.722,
+  "p95_s": 2.186,
   "published": true,
   "set_id": "fcbae2de9395",
   "slot": [
@@ -2934,7 +2934,7 @@
   "status": "stale"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-12T16:19:00.372Z",
@@ -2945,8 +2945,8 @@
   "last_seen": "2026-12-12T16:34:54.783Z",
   "last_sighting": "2026-12-12T16:34:54.783Z",
   "name": "STARSHIELD USA 558",
-  "p68_s": 0.494,
-  "p95_s": 1.306,
+  "p68_s": 0.722,
+  "p95_s": 2.186,
   "published": true,
   "set_id": "cf58e19818f5",
   "slot": [
@@ -5812,7 +5812,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "low",
   "delta_s": 0.0,
   "fix": "2026-10-16T16:46:02.400Z",
