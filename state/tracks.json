@@ -1166,7 +1166,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-17T03:25:29.357Z",
@@ -1177,8 +1177,8 @@
   "last_seen": "2026-10-17T03:42:16.238Z",
   "last_sighting": "2026-10-17T03:42:16.238Z",
   "name": "STARSHIELD USA 417",
-  "p68_s": 1.472,
-  "p95_s": 3.331,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "0229d226a48d",
   "slot": [
@@ -1496,7 +1496,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-17T04:10:01.182Z",
@@ -1507,8 +1507,8 @@
   "last_seen": "2026-10-17T04:41:54.806Z",
   "last_sighting": "2026-10-17T04:41:54.806Z",
   "name": "STARSHIELD USA 432",
-  "p68_s": 1.472,
-  "p95_s": 3.331,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "836352868c72",
   "slot": [
