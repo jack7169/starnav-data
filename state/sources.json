@@ -604,19 +604,19 @@
   "mccants": {
    "etag": "\"569d-6629ded14fe80\"",
    "labels": 301,
-   "last_attempt": "2026-12-16T18:47:58.830Z",
+   "last_attempt": "2026-12-16T20:47:37.904Z",
    "last_modified": "Mon, 14 Dec 2026 20:31:27 GMT",
-   "last_ok": "2026-12-16T18:47:58.830Z"
+   "last_ok": "2026-12-16T20:47:37.904Z"
   },
   "satcat": {
-   "etag": "\"c1f7a0bb588cdd1:0\"",
-   "last_attempt": "2026-12-15T22:48:28.715Z",
-   "last_modified": "Tue, 15 Dec 2026 05:54:22 GMT",
-   "last_ok": "2026-12-15T22:48:28.715Z"
+   "etag": "\"db3e4a658b8ddd1:0\"",
+   "last_attempt": "2026-12-16T20:47:37.904Z",
+   "last_modified": "Wed, 16 Dec 2026 18:29:33 GMT",
+   "last_ok": "2026-12-16T20:47:37.904Z"
   },
   "seesat": {
-   "last_attempt": "2026-12-16T18:47:58.830Z",
-   "last_ok": "2026-12-16T18:47:58.830Z"
+   "last_attempt": "2026-12-16T20:47:37.904Z",
+   "last_ok": "2026-12-16T20:47:37.904Z"
   }
  }
 }
