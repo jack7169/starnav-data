@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-17T00:50:41.899Z
+Generated: 2026-12-17T02:48:15.758Z
 
 ## Tracks
 
@@ -57,11 +57,11 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-17T00:50:18.503Z | ok |
+| mccants | 2026-12-17T02:47:49.165Z | ok |
 | satcat | 2026-12-16T20:47:37.904Z | ok |
-| seesat | 2026-12-17T00:50:18.503Z | ok |
-| starlink (CelesTrak) | 2026-12-17T00:34:51.465Z | ok |
-| gnss (CelesTrak) | 2026-12-17T00:34:53.284Z | ok |
+| seesat | 2026-12-17T02:47:49.165Z | ok |
+| starlink (CelesTrak) | 2026-12-17T02:22:07.202Z | ok |
+| gnss (CelesTrak) | 2026-12-17T02:22:09.287Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
