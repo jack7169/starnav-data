@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-18T00:51:36.407Z
+Generated: 2026-12-18T02:48:18.688Z
 
 ## Tracks
 
@@ -28,9 +28,9 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 108 | 0.31 | 0.49 | 1.31 |
-| operational | 3-7 | 109 | 0.41 | 0.69 | 2.19 |
-| operational | 7-14 | 98 | 0.69 | 0.96 | 2.37 |
-| operational | 14-30 | 107 | 0.75 | 1.14 | 2.89 |
+| operational | 3-7 | 105 | 0.41 | 0.70 | 2.19 |
+| operational | 7-14 | 96 | 0.66 | 1.03 | 2.38 |
+| operational | 14-30 | 106 | 0.74 | 1.13 | 2.92 |
 | operational | 30-60 | 142 | 0.96 | 1.48 | 3.33 |
 | operational | 60+ | 92 | 1.33 | 1.82 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
@@ -47,9 +47,9 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 108 | 0.31 | 0.61 | -0.30 |
-| 3-7 | 109 | 0.41 | 0.53 | -0.12 |
-| 7-14 | 98 | 0.69 | 0.77 | -0.08 |
-| 14-30 | 107 | 0.75 | 0.83 | -0.09 |
+| 3-7 | 105 | 0.41 | 0.53 | -0.12 |
+| 7-14 | 96 | 0.66 | 0.75 | -0.09 |
+| 14-30 | 106 | 0.75 | 0.81 | -0.07 |
 | 30-60 | 142 | 0.96 | 1.04 | -0.09 |
 | 60+ | 92 | 1.33 | 1.33 | +0.00 |
 
@@ -57,11 +57,11 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-18T00:51:12.873Z | ok |
+| mccants | 2026-12-18T02:47:52.852Z | ok |
 | satcat | 2026-12-17T16:48:07.472Z | ok |
-| seesat | 2026-12-18T00:51:12.873Z | ok |
-| starlink (CelesTrak) | 2026-12-18T00:35:02.484Z | ok |
-| gnss (CelesTrak) | 2026-12-18T00:35:04.332Z | ok |
+| seesat | 2026-12-18T02:47:52.852Z | ok |
+| starlink (CelesTrak) | 2026-12-18T02:21:34.821Z | ok |
+| gnss (CelesTrak) | 2026-12-18T02:21:36.621Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
