@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-19T02:48:20.586Z
+Generated: 2026-12-19T04:48:03.834Z
 
 ## Tracks
 
@@ -29,7 +29,7 @@ Low-class entries left out of the published file because they failed a check:
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 107 | 0.31 | 0.51 | 1.31 |
 | operational | 3-7 | 92 | 0.41 | 0.68 | 2.24 |
-| operational | 7-14 | 93 | 0.66 | 1.02 | 2.31 |
+| operational | 7-14 | 90 | 0.66 | 1.02 | 2.27 |
 | operational | 14-30 | 106 | 0.74 | 1.12 | 2.92 |
 | operational | 30-60 | 143 | 0.96 | 1.50 | 3.33 |
 | operational | 60+ | 92 | 1.33 | 1.82 | 3.63 |
@@ -48,7 +48,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | --- | --- | --- | --- | --- |
 | 0-3 | 107 | 0.31 | 0.61 | -0.30 |
 | 3-7 | 92 | 0.41 | 0.51 | -0.11 |
-| 7-14 | 93 | 0.66 | 0.74 | -0.08 |
+| 7-14 | 90 | 0.66 | 0.75 | -0.09 |
 | 14-30 | 106 | 0.74 | 0.78 | -0.04 |
 | 30-60 | 143 | 0.96 | 1.05 | -0.09 |
 | 60+ | 92 | 1.33 | 1.33 | +0.00 |
@@ -57,17 +57,17 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-19T02:47:52.591Z | ok |
+| mccants | 2026-12-19T04:47:40.044Z | ok |
 | satcat | 2026-12-18T14:47:17.930Z | ok |
-| seesat | 2026-12-19T02:47:52.591Z | ok |
-| starlink (CelesTrak) | 2026-12-19T02:20:42.472Z | ok |
-| gnss (CelesTrak) | 2026-12-19T02:20:44.862Z | ok |
+| seesat | 2026-12-19T04:47:40.044Z | ok |
+| starlink (CelesTrak) | 2026-12-19T04:19:48.743Z | ok |
+| gnss (CelesTrak) | 2026-12-19T04:19:50.764Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 0.5 | ok |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 0.6 | ok |
 | SeeSat-L sighting posted | 2026-12-18T08:25:52Z | 0.8 | ok |
 
 ## Sightings
