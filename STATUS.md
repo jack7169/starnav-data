@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-20T20:48:28.474Z
+Generated: 2026-12-20T22:48:14.075Z
 
 ## Tracks
 
@@ -27,9 +27,9 @@ Low-class entries left out of the published file because they failed a check:
 
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
-| operational | 0-3 | 105 | 0.31 | 0.51 | 1.31 |
+| operational | 0-3 | 102 | 0.32 | 0.51 | 1.27 |
 | operational | 3-7 | 83 | 0.41 | 0.69 | 2.30 |
-| operational | 7-14 | 80 | 0.66 | 1.04 | 2.25 |
+| operational | 7-14 | 79 | 0.66 | 0.97 | 2.25 |
 | operational | 14-30 | 110 | 0.74 | 1.12 | 3.08 |
 | operational | 30-60 | 151 | 0.96 | 1.49 | 3.43 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
@@ -46,9 +46,9 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
-| 0-3 | 105 | 0.31 | 0.61 | -0.29 |
+| 0-3 | 102 | 0.31 | 0.62 | -0.30 |
 | 3-7 | 83 | 0.41 | 0.55 | -0.14 |
-| 7-14 | 80 | 0.66 | 0.75 | -0.09 |
+| 7-14 | 79 | 0.66 | 0.74 | -0.08 |
 | 14-30 | 110 | 0.75 | 0.81 | -0.07 |
 | 30-60 | 151 | 0.96 | 1.04 | -0.09 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
@@ -57,11 +57,11 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-20T20:48:09.636Z | ok |
+| mccants | 2026-12-20T22:47:47.764Z | ok |
 | satcat | 2026-12-20T06:47:58.662Z | ok |
-| seesat | 2026-12-20T20:48:09.636Z | ok |
-| starlink (CelesTrak) | 2026-12-20T20:22:04.024Z | ok |
-| gnss (CelesTrak) | 2026-12-20T20:22:06.990Z | ok |
+| seesat | 2026-12-20T22:47:47.764Z | ok |
+| starlink (CelesTrak) | 2026-12-20T22:20:10.990Z | ok |
+| gnss (CelesTrak) | 2026-12-20T22:20:13.153Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
@@ -87,6 +87,6 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 298 |
+| no-track | 297 |
 | reduce-failed | 1 |
 | unknown-station | 2 |
