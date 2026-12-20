@@ -473,8 +473,8 @@
   "last_seen": "2026-12-09T17:06:38.032Z",
   "last_sighting": "2026-12-09T17:06:38.032Z",
   "name": "STARSHIELD USA 375",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "f22df9e244c1",
   "slot": [
@@ -539,8 +539,8 @@
   "last_seen": "2026-12-12T16:31:38.041Z",
   "last_sighting": "2026-12-12T16:31:38.041Z",
   "name": "STARSHIELD USA 383",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "fcbae2de9395",
   "slot": [
@@ -550,7 +550,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.656,
   "fix": "2026-10-21T04:47:10.921Z",
@@ -561,8 +561,8 @@
   "last_seen": "2026-10-21T04:47:10.921Z",
   "last_sighting": "2026-10-21T04:47:10.921Z",
   "name": "STARSHIELD USA 384",
-  "p68_s": 1.495,
-  "p95_s": 3.324,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "aa9c7e23deb4",
   "slot": [
@@ -858,7 +858,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-15T04:55:54.215Z",
@@ -869,8 +869,8 @@
   "last_seen": "2026-11-15T04:55:54.215Z",
   "last_sighting": "2026-10-21T03:43:35.042Z",
   "name": "STARSHIELD USA 403",
-  "p68_s": 1.495,
-  "p95_s": 3.324,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "261794d2b261",
   "slot": [
@@ -946,7 +946,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": -0.1,
   "fix": "2026-10-21T03:53:10.036Z",
@@ -957,8 +957,8 @@
   "last_seen": "2026-10-21T03:53:10.036Z",
   "last_sighting": "2026-10-21T03:53:10.036Z",
   "name": "STARSHIELD USA 407",
-  "p68_s": 1.495,
-  "p95_s": 3.324,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "13683cb75c81",
   "slot": [
@@ -1949,8 +1949,8 @@
   "last_seen": "2026-12-11T16:58:50.538Z",
   "last_sighting": "2026-12-11T16:58:50.538Z",
   "name": "STARSHIELD USA 453",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "e0edb65b82e0",
   "slot": [
@@ -1993,8 +1993,8 @@
   "last_seen": "2026-12-09T18:09:44.001Z",
   "last_sighting": "2026-12-09T18:09:44.001Z",
   "name": "STARSHIELD USA 455",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "f72af6dbf123",
   "slot": [
@@ -2213,8 +2213,8 @@
   "last_seen": "2026-12-11T17:39:03.947Z",
   "last_sighting": "2026-12-11T17:39:03.947Z",
   "name": "STARSHIELD USA 465",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "ce130830c89b",
   "slot": [
@@ -2258,8 +2258,8 @@
   "last_seen": "2026-12-11T17:32:33.016Z",
   "last_sighting": "2026-12-11T17:32:33.016Z",
   "name": "STARSHIELD USA 467",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "1042006e2af8",
   "slot": [
@@ -2610,8 +2610,8 @@
   "last_seen": "2026-12-10T18:08:02.364Z",
   "last_sighting": "2026-12-10T18:08:02.364Z",
   "name": "STARSHIELD USA 483",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "4aa7b696f405",
   "slot": [
@@ -2945,8 +2945,8 @@
   "last_seen": "2026-12-12T16:34:54.783Z",
   "last_sighting": "2026-12-12T16:34:54.783Z",
   "name": "STARSHIELD USA 558",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "cf58e19818f5",
   "slot": [
@@ -2978,7 +2978,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-09T16:56:24.838Z",
@@ -2989,8 +2989,8 @@
   "last_seen": "2026-12-09T16:56:24.838Z",
   "last_sighting": "2026-10-21T04:40:38.002Z",
   "name": "STARSHIELD USA 560",
-  "p68_s": 1.495,
-  "p95_s": 3.324,
+  "p68_s": 1.822,
+  "p95_s": 3.632,
   "published": true,
   "set_id": "dde1da0d4da7",
   "slot": [
@@ -3231,8 +3231,8 @@
   "last_seen": "2026-12-12T06:45:27.940Z",
   "last_sighting": "2026-12-12T06:45:27.940Z",
   "name": "STARSHIELD USA 577",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "57e80546a124",
   "slot": [
@@ -3561,8 +3561,8 @@
   "last_seen": "2026-12-11T06:05:41.848Z",
   "last_sighting": "2026-12-11T06:05:41.848Z",
   "name": "STARSHIELD UNID 80019",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "e307283909f2",
   "slot": [
@@ -3649,8 +3649,8 @@
   "last_seen": "2026-12-12T06:39:07.249Z",
   "last_sighting": "2026-12-12T06:39:07.249Z",
   "name": "STARSHIELD UNID 80025",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "bf9da823165d",
   "slot": [
@@ -3715,8 +3715,8 @@
   "last_seen": "2026-12-11T06:45:06.530Z",
   "last_sighting": "2026-12-11T06:45:06.530Z",
   "name": "STARSHIELD UNID 80028",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "b78cbdcc6146",
   "slot": [
@@ -3957,8 +3957,8 @@
   "last_seen": "2026-12-12T05:35:14.198Z",
   "last_sighting": "2026-12-12T05:35:14.198Z",
   "name": "STARSHIELD UNID 80040",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "ac817d804bca",
   "slot": [
@@ -4331,8 +4331,8 @@
   "last_seen": "2026-12-11T06:15:07.286Z",
   "last_sighting": "2026-12-11T06:15:07.286Z",
   "name": "STARSHIELD UNID 80060",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "a3f9c7adcab7",
   "slot": [
@@ -4375,8 +4375,8 @@
   "last_seen": "2026-12-11T05:11:31.706Z",
   "last_sighting": "2026-12-11T05:11:31.706Z",
   "name": "STARSHIELD UNID 80063",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "898f2bf9005a",
   "slot": [
@@ -5233,8 +5233,8 @@
   "last_seen": "2026-12-12T06:42:16.640Z",
   "last_sighting": "2026-12-12T06:42:16.640Z",
   "name": "STARSHIELD UNID 80105",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "20931c86b40e",
   "slot": [
@@ -5473,8 +5473,8 @@
   "last_seen": "2026-12-12T06:32:35.902Z",
   "last_sighting": "2026-12-12T06:32:35.902Z",
   "name": "STARSHIELD UNID 80117",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "a86d02425d2e",
   "slot": [
@@ -5659,8 +5659,8 @@
   "last_seen": "2026-12-11T06:08:46.348Z",
   "last_sighting": "2026-12-11T06:08:46.348Z",
   "name": "STARSHIELD UNID 80126",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "309fdfcc4250",
   "slot": [
@@ -5741,8 +5741,8 @@
   "last_seen": "2026-12-12T05:38:26.392Z",
   "last_sighting": "2026-12-12T05:38:26.392Z",
   "name": "STARSHIELD UNID 80130",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "4c1c9f53ffbf",
   "slot": [
@@ -5864,8 +5864,8 @@
   "last_seen": "2026-12-11T05:55:04.802Z",
   "last_sighting": "2026-12-11T05:55:04.802Z",
   "name": "STARSHIELD UNID 80136",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "909464dc2823",
   "slot": [
@@ -6450,8 +6450,8 @@
   "last_seen": "2026-12-11T05:45:18.481Z",
   "last_sighting": "2026-12-11T05:45:18.481Z",
   "name": "STARSHIELD UNID 80164",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "b731d2af4cde",
   "slot": [
@@ -6560,8 +6560,8 @@
   "last_seen": "2026-12-12T05:29:01.503Z",
   "last_sighting": null,
   "name": "STARSHIELD UNID 80169",
-  "p68_s": 1.007,
-  "p95_s": 2.247,
+  "p68_s": 1.042,
+  "p95_s": 2.249,
   "published": true,
   "set_id": "52ee0a0318ea",
   "slot": [

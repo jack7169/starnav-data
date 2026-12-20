@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-20T02:48:04.516Z
+Generated: 2026-12-20T04:48:14.289Z
 
 ## Tracks
 
@@ -29,7 +29,7 @@ Low-class entries left out of the published file because they failed a check:
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 105 | 0.31 | 0.51 | 1.31 |
 | operational | 3-7 | 83 | 0.41 | 0.69 | 2.30 |
-| operational | 7-14 | 81 | 0.66 | 1.01 | 2.25 |
+| operational | 7-14 | 80 | 0.66 | 1.04 | 2.25 |
 | operational | 14-30 | 107 | 0.74 | 1.11 | 2.89 |
 | operational | 30-60 | 146 | 0.96 | 1.50 | 3.32 |
 | operational | 60+ | 92 | 1.33 | 1.82 | 3.63 |
@@ -48,7 +48,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | --- | --- | --- | --- | --- |
 | 0-3 | 105 | 0.31 | 0.61 | -0.29 |
 | 3-7 | 83 | 0.41 | 0.55 | -0.14 |
-| 7-14 | 81 | 0.66 | 0.74 | -0.08 |
+| 7-14 | 80 | 0.66 | 0.75 | -0.09 |
 | 14-30 | 107 | 0.74 | 0.79 | -0.05 |
 | 30-60 | 146 | 0.96 | 1.05 | -0.09 |
 | 60+ | 92 | 1.33 | 1.33 | +0.00 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-20T02:47:38.580Z | ok |
+| mccants | 2026-12-20T04:47:52.800Z | ok |
 | satcat | 2026-12-19T10:47:23.607Z | ok |
-| seesat | 2026-12-20T02:47:38.580Z | ok |
-| starlink (CelesTrak) | 2026-12-20T02:21:11.135Z | ok |
-| gnss (CelesTrak) | 2026-12-20T02:21:13.212Z | ok |
+| seesat | 2026-12-20T04:47:52.800Z | ok |
+| starlink (CelesTrak) | 2026-12-20T04:19:16.305Z | ok |
+| gnss (CelesTrak) | 2026-12-20T04:19:19.385Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 1.5 | ok |
-| SeeSat-L sighting posted | 2026-12-19T09:11:00Z | 0.7 | ok |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 1.6 | ok |
+| SeeSat-L sighting posted | 2026-12-19T09:11:00Z | 0.8 | ok |
 
 ## Sightings
 
