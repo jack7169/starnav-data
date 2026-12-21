@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-21T08:48:10.043Z
+Generated: 2026-12-21T10:48:19.699Z
 
 ## Tracks
 
@@ -31,7 +31,7 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 3-7 | 83 | 0.41 | 0.69 | 2.30 |
 | operational | 7-14 | 75 | 0.65 | 1.00 | 2.26 |
 | operational | 14-30 | 110 | 0.74 | 1.12 | 3.08 |
-| operational | 30-60 | 151 | 0.96 | 1.49 | 3.43 |
+| operational | 30-60 | 152 | 0.96 | 1.48 | 3.42 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 1 | fallback | 15.00 | 15.00 |
@@ -50,25 +50,25 @@ Operational class against McCants' file as published (same groups, median of gro
 | 3-7 | 83 | 0.41 | 0.55 | -0.14 |
 | 7-14 | 75 | 0.65 | 0.65 | +0.00 |
 | 14-30 | 110 | 0.75 | 0.81 | -0.07 |
-| 30-60 | 151 | 0.96 | 1.04 | -0.09 |
+| 30-60 | 152 | 0.96 | 1.04 | -0.09 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-21T08:47:41.491Z | ok |
+| mccants | 2026-12-21T10:47:54.804Z | ok |
 | satcat | 2026-12-21T02:48:23.404Z | ok |
-| seesat | 2026-12-21T08:47:41.491Z | ok |
-| starlink (CelesTrak) | 2026-12-21T08:25:10.127Z | ok |
-| gnss (CelesTrak) | 2026-12-21T08:25:13.324Z | ok |
+| seesat | 2026-12-21T10:47:54.804Z | ok |
+| starlink (CelesTrak) | 2026-12-21T10:19:09.008Z | ok |
+| gnss (CelesTrak) | 2026-12-21T10:19:11.339Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
 | McCants set first seen | 2026-12-18T14:47:17.930Z | 2.8 | ok |
-| SeeSat-L sighting posted | 2026-12-20T09:49:02Z | 1.0 | ok |
+| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 0.1 | ok |
 
 ## Sightings
 
@@ -81,7 +81,7 @@ Newest input from each source (a source can answer and still bring nothing new):
 | 2026-W49 | 2026-11-30 | 0 | 0 |
 | 2026-W50 | 2026-12-07 | 28 | 26 |
 | 2026-W51 | 2026-12-14 | 18 | 18 |
-| 2026-W52 | 2026-12-21 | 0 | 0 |
+| 2026-W52 | 2026-12-21 | 1 | 1 |
 
 ## Unmatched passes (last 30 days)
 
