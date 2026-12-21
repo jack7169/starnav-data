@@ -770,7 +770,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-21T04:15:57.460Z",
@@ -781,8 +781,8 @@
   "last_seen": "2026-11-21T04:46:56.619Z",
   "last_sighting": "2026-11-21T04:46:56.619Z",
   "name": "STARSHIELD USA 395",
-  "p68_s": 1.123,
-  "p95_s": 3.075,
+  "p68_s": 1.487,
+  "p95_s": 3.434,
   "published": true,
   "set_id": "47d024860699",
   "slot": [
@@ -1364,7 +1364,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-22T04:04:59.771Z",
@@ -1375,8 +1375,8 @@
   "last_seen": "2026-10-22T04:37:05.381Z",
   "last_sighting": "2026-10-22T04:37:05.381Z",
   "name": "STARSHIELD USA 426",
-  "p68_s": 1.487,
-  "p95_s": 3.434,
+  "p68_s": 1.855,
+  "p95_s": 3.629,
   "published": true,
   "set_id": "35808f83c898",
   "slot": [
