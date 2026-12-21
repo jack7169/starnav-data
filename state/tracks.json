@@ -6115,7 +6115,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-21T16:12:58.294Z",
@@ -6126,8 +6126,8 @@
   "last_seen": "2026-11-21T16:43:53.157Z",
   "last_sighting": "2026-11-21T16:43:53.157Z",
   "name": "STARSHIELD UNID 80149",
-  "p68_s": 1.123,
-  "p95_s": 3.075,
+  "p68_s": 1.476,
+  "p95_s": 3.425,
   "published": true,
   "set_id": "dca39f046c6a",
   "slot": [
@@ -6389,7 +6389,7 @@
   "name": "STARSHIELD UNID 80161",
   "p68_s": 15.0,
   "p95_s": 15.0,
-  "published": true,
+  "published": false,
   "set_id": "f64d800ca6a6",
   "slot": null,
   "status": "active"
