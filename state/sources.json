@@ -617,19 +617,19 @@
   "mccants": {
    "etag": "\"5652-662e8c6c439ed\"",
    "labels": 301,
-   "last_attempt": "2026-12-21T01:02:12.597Z",
+   "last_attempt": "2026-12-21T02:48:23.404Z",
    "last_modified": "Fri, 18 Dec 2026 13:49:26 GMT",
-   "last_ok": "2026-12-21T01:02:12.597Z"
+   "last_ok": "2026-12-21T02:48:23.404Z"
   },
   "satcat": {
-   "etag": "\"d61619cfc8fdd1:0\"",
-   "last_attempt": "2026-12-20T06:47:58.662Z",
-   "last_modified": "Sat, 19 Dec 2026 21:00:58 GMT",
-   "last_ok": "2026-12-20T06:47:58.662Z"
+   "etag": "\"22f84853bf90dd1:0\"",
+   "last_attempt": "2026-12-21T02:48:23.404Z",
+   "last_modified": "Sun, 20 Dec 2026 20:18:50 GMT",
+   "last_ok": "2026-12-21T02:48:23.404Z"
   },
   "seesat": {
-   "last_attempt": "2026-12-21T01:02:12.597Z",
-   "last_ok": "2026-12-21T01:02:12.597Z"
+   "last_attempt": "2026-12-21T02:48:23.404Z",
+   "last_ok": "2026-12-21T02:48:23.404Z"
   }
  }
 }
