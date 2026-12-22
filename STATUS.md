@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-22T20:48:19.679Z
+Generated: 2026-12-22T22:48:05.483Z
 
 ## Tracks
 
@@ -27,7 +27,7 @@ Low-class entries left out of the published file because they failed a check:
 
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
-| operational | 0-3 | 87 | 0.31 | 0.51 | 1.27 |
+| operational | 0-3 | 85 | 0.31 | 0.51 | 1.27 |
 | operational | 3-7 | 81 | 0.41 | 0.68 | 2.19 |
 | operational | 7-14 | 63 | 0.65 | 0.88 | 2.05 |
 | operational | 14-30 | 108 | 0.74 | 1.14 | 3.08 |
@@ -46,7 +46,7 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
-| 0-3 | 87 | 0.31 | 0.59 | -0.28 |
+| 0-3 | 85 | 0.31 | 0.61 | -0.30 |
 | 3-7 | 81 | 0.41 | 0.55 | -0.14 |
 | 7-14 | 63 | 0.65 | 0.56 | +0.09 |
 | 14-30 | 108 | 0.75 | 0.81 | -0.07 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-22T20:47:54.001Z | ok |
-| satcat | 2026-12-22T00:51:51.029Z | ok |
-| seesat | 2026-12-22T20:47:54.001Z | ok |
-| starlink (CelesTrak) | 2026-12-22T20:19:43.395Z | ok |
-| gnss (CelesTrak) | 2026-12-22T20:19:46.547Z | ok |
+| mccants | 2026-12-22T22:47:42.239Z | ok |
+| satcat | 2026-12-22T22:47:42.239Z | ok |
+| seesat | 2026-12-22T22:47:42.239Z | ok |
+| starlink (CelesTrak) | 2026-12-22T22:19:09.609Z | ok |
+| gnss (CelesTrak) | 2026-12-22T22:19:12.290Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
 | McCants set first seen | 2026-12-18T14:47:17.930Z | 4.3 | **STALE for 4 days** |
-| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 1.5 | ok |
+| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 1.6 | ok |
 
 ## Sightings
 
@@ -87,5 +87,5 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 251 |
+| no-track | 250 |
 | unknown-station | 2 |
