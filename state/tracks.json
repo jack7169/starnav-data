@@ -5790,7 +5790,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-22T15:57:16.928Z",
@@ -5801,8 +5801,8 @@
   "last_seen": "2026-11-22T16:28:18.468Z",
   "last_sighting": "2026-11-22T16:28:18.468Z",
   "name": "STARSHIELD UNID 80133",
-  "p68_s": 1.137,
-  "p95_s": 3.081,
+  "p68_s": 1.476,
+  "p95_s": 3.425,
   "published": true,
   "set_id": "490cd9db3122",
   "slot": [
@@ -6137,7 +6137,7 @@
   "status": "active"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-22T16:06:55.102Z",
@@ -6148,8 +6148,8 @@
   "last_seen": "2026-11-22T16:37:58.679Z",
   "last_sighting": "2026-11-22T16:37:58.679Z",
   "name": "STARSHIELD UNID 80150",
-  "p68_s": 1.137,
-  "p95_s": 3.081,
+  "p68_s": 1.476,
+  "p95_s": 3.425,
   "published": true,
   "set_id": "a8737dd2ebc7",
   "slot": [
