@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-24T02:48:17.199Z
+Generated: 2026-12-24T04:47:58.253Z
 
 ## Tracks
 
@@ -30,7 +30,7 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 0-3 | 72 | 0.32 | 0.52 | 1.23 |
 | operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
 | operational | 7-14 | 55 | 0.65 | 0.94 | 2.12 |
-| operational | 14-30 | 107 | 0.75 | 1.14 | 3.08 |
+| operational | 14-30 | 106 | 0.76 | 1.14 | 3.09 |
 | operational | 30-60 | 151 | 0.96 | 1.45 | 3.43 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
@@ -49,7 +49,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | 0-3 | 72 | 0.31 | 0.60 | -0.28 |
 | 3-7 | 65 | 0.53 | 0.55 | -0.02 |
 | 7-14 | 55 | 0.65 | 0.56 | +0.09 |
-| 14-30 | 107 | 0.75 | 0.83 | -0.09 |
+| 14-30 | 106 | 0.76 | 0.84 | -0.08 |
 | 30-60 | 151 | 0.96 | 1.04 | -0.08 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
 
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-24T02:47:51.722Z | ok |
+| mccants | 2026-12-24T04:47:36.847Z | ok |
 | satcat | 2026-12-23T18:47:52.964Z | ok |
-| seesat | 2026-12-24T02:47:51.722Z | ok |
-| starlink (CelesTrak) | 2026-12-24T02:22:07.149Z | ok |
-| gnss (CelesTrak) | 2026-12-24T02:22:09.132Z | ok |
+| seesat | 2026-12-24T04:47:36.847Z | ok |
+| starlink (CelesTrak) | 2026-12-24T04:21:07.940Z | ok |
+| gnss (CelesTrak) | 2026-12-24T04:21:10.880Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 5.5 | **STALE for 5 days** |
-| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 2.7 | ok |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 5.6 | **STALE for 5 days** |
+| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 2.8 | ok |
 
 ## Sightings
 
@@ -87,5 +87,5 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 227 |
+| no-track | 224 |
 | unknown-station | 2 |
