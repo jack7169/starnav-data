@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-24T00:52:30.658Z
+Generated: 2026-12-24T02:48:17.199Z
 
 ## Tracks
 
@@ -27,11 +27,11 @@ Low-class entries left out of the published file because they failed a check:
 
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
-| operational | 0-3 | 75 | 0.31 | 0.51 | 1.22 |
-| operational | 3-7 | 67 | 0.50 | 0.73 | 2.27 |
-| operational | 7-14 | 57 | 0.65 | 0.97 | 2.10 |
+| operational | 0-3 | 72 | 0.32 | 0.52 | 1.23 |
+| operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
+| operational | 7-14 | 55 | 0.65 | 0.94 | 2.12 |
 | operational | 14-30 | 107 | 0.75 | 1.14 | 3.08 |
-| operational | 30-60 | 152 | 0.96 | 1.48 | 3.42 |
+| operational | 30-60 | 151 | 0.96 | 1.45 | 3.43 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 1 | fallback | 15.00 | 15.00 |
@@ -46,28 +46,28 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
-| 0-3 | 75 | 0.31 | 0.61 | -0.30 |
-| 3-7 | 67 | 0.50 | 0.53 | -0.03 |
-| 7-14 | 57 | 0.65 | 0.56 | +0.09 |
+| 0-3 | 72 | 0.31 | 0.60 | -0.28 |
+| 3-7 | 65 | 0.53 | 0.55 | -0.02 |
+| 7-14 | 55 | 0.65 | 0.56 | +0.09 |
 | 14-30 | 107 | 0.75 | 0.83 | -0.09 |
-| 30-60 | 152 | 0.96 | 1.04 | -0.09 |
+| 30-60 | 151 | 0.96 | 1.04 | -0.08 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-24T00:52:06.518Z | ok |
+| mccants | 2026-12-24T02:47:51.722Z | ok |
 | satcat | 2026-12-23T18:47:52.964Z | ok |
-| seesat | 2026-12-24T00:52:06.518Z | ok |
-| starlink (CelesTrak) | 2026-12-24T00:35:17.641Z | ok |
-| gnss (CelesTrak) | 2026-12-24T00:35:20.818Z | ok |
+| seesat | 2026-12-24T02:47:51.722Z | ok |
+| starlink (CelesTrak) | 2026-12-24T02:22:07.149Z | ok |
+| gnss (CelesTrak) | 2026-12-24T02:22:09.132Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 5.4 | **STALE for 5 days** |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 5.5 | **STALE for 5 days** |
 | SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 2.7 | ok |
 
 ## Sightings
