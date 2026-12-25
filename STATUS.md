@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-25T18:48:11.403Z
+Generated: 2026-12-25T20:48:06.520Z
 
 ## Tracks
 
@@ -29,7 +29,7 @@ Low-class entries left out of the published file because they failed a check:
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 67 | 0.32 | 0.51 | 1.25 |
 | operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
-| operational | 7-14 | 52 | 0.53 | 0.93 | 2.15 |
+| operational | 7-14 | 50 | 0.53 | 0.89 | 2.01 |
 | operational | 14-30 | 104 | 0.76 | 1.14 | 3.09 |
 | operational | 30-60 | 151 | 0.96 | 1.45 | 3.43 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
@@ -48,7 +48,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | --- | --- | --- | --- | --- |
 | 0-3 | 67 | 0.32 | 0.61 | -0.30 |
 | 3-7 | 65 | 0.53 | 0.55 | -0.02 |
-| 7-14 | 52 | 0.53 | 0.53 | -0.00 |
+| 7-14 | 50 | 0.53 | 0.53 | +0.00 |
 | 14-30 | 104 | 0.76 | 0.84 | -0.08 |
 | 30-60 | 151 | 0.96 | 1.04 | -0.08 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
@@ -57,9 +57,9 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-25T18:47:48.407Z | ok |
+| mccants | 2026-12-25T20:47:44.306Z | ok |
 | satcat | 2026-12-25T10:48:39.302Z | ok |
-| seesat | 2026-12-25T18:47:48.407Z | ok |
+| seesat | 2026-12-25T20:47:44.306Z | ok |
 | starlink (CelesTrak) | 2026-12-25T18:21:04.112Z | ok |
 | gnss (CelesTrak) | 2026-12-25T18:21:08.391Z | ok |
 
@@ -67,8 +67,8 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 7.2 | **STALE for 7 days** |
-| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 4.4 | **STALE for 4 days** |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 7.3 | **STALE for 7 days** |
+| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 4.5 | **STALE for 4 days** |
 
 ## Sightings
 
@@ -87,5 +87,5 @@ Newest input from each source (a source can answer and still bring nothing new):
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 142 |
+| no-track | 140 |
 | unknown-station | 2 |
