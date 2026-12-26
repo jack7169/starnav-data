@@ -3101,13 +3101,13 @@
   "name": "STARSHIELD USA 565",
   "p68_s": 1.855,
   "p95_s": 3.629,
-  "published": true,
+  "published": false,
   "set_id": "1c5bec436f28",
   "slot": [
    21,
    24
   ],
-  "status": "stale"
+  "status": "retired"
  },
  {
   "band": "14-30",
