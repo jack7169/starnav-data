@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-27T10:47:38.966Z
+Generated: 2026-12-27T12:48:20.551Z
 
 ## Tracks
 
@@ -30,8 +30,8 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 0-3 | 67 | 0.32 | 0.51 | 1.25 |
 | operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
 | operational | 7-14 | 50 | 0.53 | 0.89 | 2.01 |
-| operational | 14-30 | 104 | 0.76 | 1.14 | 3.09 |
-| operational | 30-60 | 151 | 0.96 | 1.45 | 3.43 |
+| operational | 14-30 | 105 | 0.75 | 1.14 | 3.09 |
+| operational | 30-60 | 153 | 0.96 | 1.44 | 3.42 |
 | operational | 60+ | 94 | 1.33 | 1.85 | 3.63 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 1 | fallback | 15.00 | 15.00 |
@@ -49,26 +49,26 @@ Operational class against McCants' file as published (same groups, median of gro
 | 0-3 | 67 | 0.32 | 0.61 | -0.30 |
 | 3-7 | 65 | 0.53 | 0.55 | -0.02 |
 | 7-14 | 50 | 0.53 | 0.53 | +0.00 |
-| 14-30 | 104 | 0.76 | 0.84 | -0.08 |
-| 30-60 | 151 | 0.96 | 1.04 | -0.08 |
+| 14-30 | 105 | 0.75 | 0.83 | -0.09 |
+| 30-60 | 153 | 0.96 | 1.04 | -0.08 |
 | 60+ | 94 | 1.33 | 1.33 | +0.00 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-27T10:47:20.197Z | ok |
+| mccants | 2026-12-27T12:47:55.449Z | ok |
 | satcat | 2026-12-27T04:47:53.095Z | ok |
-| seesat | 2026-12-27T10:47:20.197Z | ok |
-| starlink (CelesTrak) | 2026-12-27T10:19:07.612Z | ok |
-| gnss (CelesTrak) | 2026-12-27T10:19:09.363Z | ok |
+| seesat | 2026-12-27T12:47:55.449Z | ok |
+| starlink (CelesTrak) | 2026-12-27T12:22:35.725Z | ok |
+| gnss (CelesTrak) | 2026-12-27T12:22:37.991Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-18T14:47:17.930Z | 8.8 | **STALE for 8 days** |
-| SeeSat-L sighting posted | 2026-12-21T09:02:22Z | 6.1 | **STALE for 6 days** |
+| McCants set first seen | 2026-12-18T14:47:17.930Z | 8.9 | **STALE for 8 days** |
+| SeeSat-L sighting posted | 2026-12-27T11:18:55Z | 0.1 | ok |
 
 ## Sightings
 
@@ -81,11 +81,11 @@ Newest input from each source (a source can answer and still bring nothing new):
 | 2026-W49 | 2026-11-30 | 0 | 0 |
 | 2026-W50 | 2026-12-07 | 28 | 26 |
 | 2026-W51 | 2026-12-14 | 18 | 18 |
-| 2026-W52 | 2026-12-21 | 1 | 1 |
+| 2026-W52 | 2026-12-21 | 4 | 4 |
 
 ## Unmatched passes (last 30 days)
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 97 |
+| no-track | 105 |
 | unknown-station | 2 |
