@@ -48,3 +48,5 @@
 {"class":"operational","err_base_s":-1.145,"err_s":-1.145,"gap_d":48.52,"group_start":"2026-12-27T05:59:10.003Z","pass_id":"9926-99158-20261227T055910","posted":"2026-12-27T10:52:17Z","station":"9926","track":80065,"xt_km":1.06}
 {"class":"operational","err_base_s":-0.594,"err_s":-0.594,"gap_d":17.499,"group_start":"2026-12-27T06:08:50.569Z","pass_id":"9926-62354-20261227T060850","posted":"2026-12-27T10:52:17Z","station":"9926","track":62354,"xt_km":2.007}
 {"class":"operational","err_base_s":-0.144,"err_s":-0.144,"gap_d":50.525,"group_start":"2026-12-27T06:18:51.433Z","pass_id":"9926-62345-20261227T061851","posted":"2026-12-27T10:52:17Z","station":"9926","track":62345,"xt_km":-0.665}
+{"class":"operational","err_base_s":1.575,"err_s":1.575,"gap_d":43.575,"group_start":"2026-12-28T06:47:16.107Z","pass_id":"9926-62340-20261228T064716","posted":"2026-12-28T08:47:05Z","station":"9926","track":62340,"xt_km":-1.221}
+{"class":"operational","err_base_s":-0.621,"err_s":-0.621,"gap_d":48.52,"group_start":"2026-12-28T06:50:27.564Z","pass_id":"9926-62341-20261228T065027","posted":"2026-12-28T08:47:05Z","station":"9926","track":62341,"xt_km":0.83}
