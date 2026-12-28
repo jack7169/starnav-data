@@ -1584,7 +1584,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-29T17:33:09.053Z",
@@ -1595,8 +1595,8 @@
   "last_seen": "2026-10-29T17:50:06.517Z",
   "last_sighting": "2026-10-29T17:50:06.517Z",
   "name": "STARSHIELD USA 436",
-  "p68_s": 1.447,
-  "p95_s": 3.395,
+  "p68_s": 1.855,
+  "p95_s": 3.629,
   "published": true,
   "set_id": "781d15c6f6e7",
   "slot": [
@@ -1606,7 +1606,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-10-29T17:23:30.600Z",
@@ -1617,8 +1617,8 @@
   "last_seen": "2026-10-29T17:40:12.675Z",
   "last_sighting": "2026-10-29T17:40:12.675Z",
   "name": "STARSHIELD USA 437",
-  "p68_s": 1.447,
-  "p95_s": 3.395,
+  "p68_s": 1.855,
+  "p95_s": 3.629,
   "published": true,
   "set_id": "2a96690273b3",
   "slot": [
@@ -3110,7 +3110,7 @@
   "status": "retired"
  },
  {
-  "band": "14-30",
+  "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-28T16:40:24.628Z",
@@ -3121,8 +3121,8 @@
   "last_seen": "2026-11-28T17:11:23.359Z",
   "last_sighting": "2026-11-28T17:11:23.359Z",
   "name": "STARSHIELD USA 572",
-  "p68_s": 1.137,
-  "p95_s": 3.091,
+  "p68_s": 1.447,
+  "p95_s": 3.395,
   "published": true,
   "set_id": "94edf4491c96",
   "slot": [
@@ -5973,7 +5973,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "low",
   "delta_s": 0.0,
   "fix": "2026-10-29T17:23:58.474Z",
