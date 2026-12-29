@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-29T20:48:12.562Z
+Generated: 2026-12-29T22:47:55.564Z
 
 ## Tracks
 
@@ -28,8 +28,8 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 67 | 0.32 | 0.51 | 1.25 |
-| operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
-| operational | 7-14 | 50 | 0.53 | 0.89 | 2.01 |
+| operational | 3-7 | 62 | 0.57 | 0.76 | 2.31 |
+| operational | 7-14 | 49 | 0.53 | 0.85 | 2.02 |
 | operational | 14-30 | 105 | 0.75 | 1.14 | 3.09 |
 | operational | 30-60 | 157 | 0.96 | 1.43 | 3.38 |
 | operational | 60+ | 97 | 1.40 | 1.93 | 3.62 |
@@ -47,8 +47,8 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 67 | 0.32 | 0.61 | -0.30 |
-| 3-7 | 65 | 0.53 | 0.55 | -0.02 |
-| 7-14 | 50 | 0.53 | 0.53 | +0.00 |
+| 3-7 | 62 | 0.57 | 0.58 | -0.01 |
+| 7-14 | 49 | 0.53 | 0.53 | +0.01 |
 | 14-30 | 105 | 0.75 | 0.83 | -0.09 |
 | 30-60 | 157 | 0.96 | 1.04 | -0.08 |
 | 60+ | 97 | 1.40 | 1.39 | +0.02 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-29T20:47:46.739Z | ok |
+| mccants | 2026-12-29T22:47:35.259Z | ok |
 | satcat | 2026-12-29T20:47:46.739Z | ok |
-| seesat | 2026-12-29T20:47:46.739Z | ok |
-| starlink (CelesTrak) | 2026-12-29T20:19:31.727Z | ok |
-| gnss (CelesTrak) | 2026-12-29T20:19:35.224Z | ok |
+| seesat | 2026-12-29T22:47:35.259Z | ok |
+| starlink (CelesTrak) | 2026-12-29T22:19:02.637Z | ok |
+| gnss (CelesTrak) | 2026-12-29T22:19:04.997Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-28T20:47:51.700Z | 1.0 | ok |
-| SeeSat-L sighting posted | 2026-12-29T20:35:50Z | 0.0 | ok |
+| McCants set first seen | 2026-12-28T20:47:51.700Z | 1.1 | ok |
+| SeeSat-L sighting posted | 2026-12-29T20:35:50Z | 0.1 | ok |
 
 ## Sightings
 
