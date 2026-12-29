@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-29T18:48:10.273Z
+Generated: 2026-12-29T20:48:12.562Z
 
 ## Tracks
 
@@ -31,8 +31,8 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 3-7 | 65 | 0.53 | 0.74 | 2.29 |
 | operational | 7-14 | 50 | 0.53 | 0.89 | 2.01 |
 | operational | 14-30 | 105 | 0.75 | 1.14 | 3.09 |
-| operational | 30-60 | 155 | 0.96 | 1.45 | 3.40 |
-| operational | 60+ | 96 | 1.38 | 1.92 | 3.62 |
+| operational | 30-60 | 157 | 0.96 | 1.43 | 3.38 |
+| operational | 60+ | 97 | 1.40 | 1.93 | 3.62 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 1 | fallback | 15.00 | 15.00 |
 | low | 7-14 | 0 | fallback | 15.00 | 15.00 |
@@ -50,25 +50,25 @@ Operational class against McCants' file as published (same groups, median of gro
 | 3-7 | 65 | 0.53 | 0.55 | -0.02 |
 | 7-14 | 50 | 0.53 | 0.53 | +0.00 |
 | 14-30 | 105 | 0.75 | 0.83 | -0.09 |
-| 30-60 | 155 | 0.96 | 1.04 | -0.08 |
-| 60+ | 96 | 1.38 | 1.37 | +0.01 |
+| 30-60 | 157 | 0.96 | 1.04 | -0.08 |
+| 60+ | 97 | 1.40 | 1.39 | +0.02 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-29T18:47:36.961Z | ok |
-| satcat | 2026-12-28T22:48:48.925Z | ok |
-| seesat | 2026-12-29T18:47:36.961Z | ok |
-| starlink (CelesTrak) | 2026-12-29T16:20:20.847Z | ok |
-| gnss (CelesTrak) | 2026-12-29T16:20:27.367Z | ok |
+| mccants | 2026-12-29T20:47:46.739Z | ok |
+| satcat | 2026-12-29T20:47:46.739Z | ok |
+| seesat | 2026-12-29T20:47:46.739Z | ok |
+| starlink (CelesTrak) | 2026-12-29T20:19:31.727Z | ok |
+| gnss (CelesTrak) | 2026-12-29T20:19:35.224Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-28T20:47:51.700Z | 0.9 | ok |
-| SeeSat-L sighting posted | 2026-12-29T11:23:34Z | 0.3 | ok |
+| McCants set first seen | 2026-12-28T20:47:51.700Z | 1.0 | ok |
+| SeeSat-L sighting posted | 2026-12-29T20:35:50Z | 0.0 | ok |
 
 ## Sightings
 
@@ -81,7 +81,7 @@ Newest input from each source (a source can answer and still bring nothing new):
 | 2026-W50 | 2026-12-07 | 28 | 26 |
 | 2026-W51 | 2026-12-14 | 18 | 18 |
 | 2026-W52 | 2026-12-21 | 4 | 4 |
-| 2026-W53 | 2026-12-28 | 4 | 4 |
+| 2026-W53 | 2026-12-28 | 8 | 7 |
 
 ## Unmatched passes (last 30 days)
 
