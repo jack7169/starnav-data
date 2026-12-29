@@ -75,10 +75,10 @@
    },
    "60+": {
     "fallback": false,
-    "median_s": 1.331,
-    "n": 94,
-    "p68_s": 1.855,
-    "p95_s": 3.629
+    "median_s": 1.377,
+    "n": 96,
+    "p68_s": 1.919,
+    "p95_s": 3.625
    },
    "7-14": {
     "fallback": false,
@@ -96,17 +96,17 @@
    "stale": 31
   },
   "operational": {
-   "active": 238,
+   "active": 239,
    "retired": 17,
-   "stale": 9
+   "stale": 8
   },
   "published": 247
  },
- "generated": "2026-12-29T10:48:58.721Z",
+ "generated": "2026-12-29T12:47:48.081Z",
  "schema": 1,
  "sources": {
-  "mccants": "2026-12-29T10:48:34.297Z",
+  "mccants": "2026-12-29T12:47:25.140Z",
   "satcat": "2026-12-28T22:48:48.925Z",
-  "seesat": "2026-12-29T10:48:34.297Z"
+  "seesat": "2026-12-29T12:47:25.140Z"
  }
 }
