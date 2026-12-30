@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-30T20:47:44.293Z
+Generated: 2026-12-30T22:48:11.601Z
 
 ## Tracks
 
@@ -28,7 +28,7 @@ Low-class entries left out of the published file because they failed a check:
 | Class | Gap band (days) | n | Median (s) | p68 (s) | p95 (s) |
 | --- | --- | --- | --- | --- | --- |
 | operational | 0-3 | 67 | 0.32 | 0.51 | 1.25 |
-| operational | 3-7 | 59 | 0.55 | 0.74 | 2.31 |
+| operational | 3-7 | 58 | 0.54 | 0.74 | 2.31 |
 | operational | 7-14 | 49 | 0.53 | 0.85 | 2.02 |
 | operational | 14-30 | 103 | 0.74 | 1.12 | 3.00 |
 | operational | 30-60 | 157 | 0.96 | 1.43 | 3.38 |
@@ -47,7 +47,7 @@ Operational class against McCants' file as published (same groups, median of gro
 | Gap band (days) | Groups | Ours (s) | McCants (s) | Ours minus McCants (s) |
 | --- | --- | --- | --- | --- |
 | 0-3 | 67 | 0.32 | 0.61 | -0.30 |
-| 3-7 | 59 | 0.55 | 0.56 | -0.01 |
+| 3-7 | 58 | 0.54 | 0.56 | -0.02 |
 | 7-14 | 49 | 0.53 | 0.53 | +0.01 |
 | 14-30 | 103 | 0.74 | 0.79 | -0.05 |
 | 30-60 | 157 | 0.96 | 1.04 | -0.08 |
@@ -57,18 +57,18 @@ Operational class against McCants' file as published (same groups, median of gro
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-30T20:47:20.273Z | ok |
+| mccants | 2026-12-30T22:47:47.254Z | ok |
 | satcat | 2026-12-30T18:48:00.251Z | ok |
-| seesat | 2026-12-30T20:47:20.273Z | ok |
-| starlink (CelesTrak) | 2026-12-30T20:19:15.914Z | ok |
-| gnss (CelesTrak) | 2026-12-30T20:19:17.903Z | ok |
+| seesat | 2026-12-30T22:47:47.254Z | ok |
+| starlink (CelesTrak) | 2026-12-30T22:19:07.019Z | ok |
+| gnss (CelesTrak) | 2026-12-30T22:19:09.737Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-28T20:47:51.700Z | 2.0 | ok |
-| SeeSat-L sighting posted | 2026-12-30T09:34:22Z | 0.5 | ok |
+| McCants set first seen | 2026-12-28T20:47:51.700Z | 2.1 | ok |
+| SeeSat-L sighting posted | 2026-12-30T09:34:22Z | 0.6 | ok |
 
 ## Sightings
 
