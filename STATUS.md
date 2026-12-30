@@ -1,6 +1,6 @@
 # Starshield tracks: status
 
-Generated: 2026-12-30T08:48:27.922Z
+Generated: 2026-12-30T10:48:10.501Z
 
 ## Tracks
 
@@ -32,7 +32,7 @@ Low-class entries left out of the published file because they failed a check:
 | operational | 7-14 | 49 | 0.53 | 0.85 | 2.02 |
 | operational | 14-30 | 103 | 0.74 | 1.12 | 3.00 |
 | operational | 30-60 | 157 | 0.96 | 1.43 | 3.38 |
-| operational | 60+ | 97 | 1.40 | 1.93 | 3.62 |
+| operational | 60+ | 98 | 1.38 | 1.92 | 3.62 |
 | low | 0-3 | 1 | fallback | 15.00 | 15.00 |
 | low | 3-7 | 1 | fallback | 15.00 | 15.00 |
 | low | 7-14 | 0 | fallback | 15.00 | 15.00 |
@@ -51,24 +51,24 @@ Operational class against McCants' file as published (same groups, median of gro
 | 7-14 | 49 | 0.53 | 0.53 | +0.01 |
 | 14-30 | 103 | 0.74 | 0.79 | -0.05 |
 | 30-60 | 157 | 0.96 | 1.04 | -0.08 |
-| 60+ | 97 | 1.40 | 1.39 | +0.02 |
+| 60+ | 98 | 1.38 | 1.37 | +0.01 |
 
 ## Sources
 
 | Source | Last successful fetch | State |
 | --- | --- | --- |
-| mccants | 2026-12-30T08:48:01.310Z | ok |
+| mccants | 2026-12-30T10:47:47.507Z | ok |
 | satcat | 2026-12-29T20:47:46.739Z | ok |
-| seesat | 2026-12-30T08:48:01.310Z | ok |
-| starlink (CelesTrak) | 2026-12-30T08:22:42.074Z | ok |
-| gnss (CelesTrak) | 2026-12-30T08:22:45.300Z | ok |
+| seesat | 2026-12-30T10:47:47.507Z | ok |
+| starlink (CelesTrak) | 2026-12-30T10:19:22.018Z | ok |
+| gnss (CelesTrak) | 2026-12-30T10:19:24.631Z | ok |
 
 Newest input from each source (a source can answer and still bring nothing new):
 
 | Input | Newest | Age (days) | State |
 | --- | --- | --- | --- |
-| McCants set first seen | 2026-12-28T20:47:51.700Z | 1.5 | ok |
-| SeeSat-L sighting posted | 2026-12-29T20:35:50Z | 0.5 | ok |
+| McCants set first seen | 2026-12-28T20:47:51.700Z | 1.6 | ok |
+| SeeSat-L sighting posted | 2026-12-30T09:34:22Z | 0.1 | ok |
 
 ## Sightings
 
@@ -81,11 +81,11 @@ Newest input from each source (a source can answer and still bring nothing new):
 | 2026-W50 | 2026-12-07 | 28 | 26 |
 | 2026-W51 | 2026-12-14 | 18 | 18 |
 | 2026-W52 | 2026-12-21 | 4 | 4 |
-| 2026-W53 | 2026-12-28 | 8 | 7 |
+| 2026-W53 | 2026-12-28 | 9 | 8 |
 
 ## Unmatched passes (last 30 days)
 
 | Reason | Passes |
 | --- | --- |
-| no-track | 98 |
+| no-track | 102 |
 | unknown-station | 2 |
