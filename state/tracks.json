@@ -2555,7 +2555,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-01T03:54:59.992Z",
@@ -2566,8 +2566,8 @@
   "last_seen": "2026-11-01T04:11:46.751Z",
   "last_sighting": "2026-11-01T04:11:46.751Z",
   "name": "STARSHIELD USA 481",
-  "p68_s": 1.433,
-  "p95_s": 3.375,
+  "p68_s": 1.921,
+  "p95_s": 3.622,
   "published": true,
   "set_id": "58645c02ce49",
   "slot": [
@@ -2714,7 +2714,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -2.708,
+  "delta_s": -2.712,
   "fix": "2026-12-28T16:55:43.493Z",
   "id": 63336,
   "labels": [
@@ -4168,7 +4168,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 2.552,
+  "delta_s": 2.545,
   "fix": "2026-12-28T17:49:43.305Z",
   "id": 80052,
   "labels": [
@@ -4903,7 +4903,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -1.234,
+  "delta_s": -1.241,
   "fix": "2026-12-28T17:32:44.742Z",
   "id": 80090,
   "labels": [
@@ -4925,7 +4925,7 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": 0.22,
+  "delta_s": 0.213,
   "fix": "2026-12-28T17:36:04.991Z",
   "id": 80091,
   "labels": [
