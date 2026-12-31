@@ -3035,13 +3035,13 @@
   "name": "STARSHIELD USA 562",
   "p68_s": 1.921,
   "p95_s": 3.622,
-  "published": true,
+  "published": false,
   "set_id": "f51abf208149",
   "slot": [
    21,
    22
   ],
-  "status": "stale"
+  "status": "retired"
  },
  {
   "band": "30-60",
