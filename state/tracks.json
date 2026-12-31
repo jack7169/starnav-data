@@ -66,7 +66,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-17T17:10:56.479Z",
@@ -77,8 +77,8 @@
   "last_seen": "2026-12-17T17:41:54.780Z",
   "last_sighting": "2026-12-17T17:41:54.780Z",
   "name": "STARSHIELD USA 357",
-  "p68_s": 0.847,
-  "p95_s": 2.018,
+  "p68_s": 1.116,
+  "p95_s": 2.997,
   "published": true,
   "set_id": "e8830bd97cdf",
   "slot": [
@@ -154,7 +154,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-17T17:20:37.026Z",
@@ -165,8 +165,8 @@
   "last_seen": "2026-12-17T17:51:49.332Z",
   "last_sighting": "2026-12-17T17:51:49.332Z",
   "name": "STARSHIELD USA 361",
-  "p68_s": 0.847,
-  "p95_s": 2.018,
+  "p68_s": 1.116,
+  "p95_s": 2.997,
   "published": true,
   "set_id": "f66cd18dbe7b",
   "slot": [
@@ -2070,7 +2070,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-17T16:16:47.936Z",
@@ -2081,8 +2081,8 @@
   "last_seen": "2026-12-17T16:48:03.300Z",
   "last_sighting": "2026-12-17T16:48:03.300Z",
   "name": "STARSHIELD USA 459",
-  "p68_s": 0.847,
-  "p95_s": 2.018,
+  "p68_s": 1.116,
+  "p95_s": 2.997,
   "published": true,
   "set_id": "8c3d98d3d3e7",
   "slot": [
@@ -2467,7 +2467,7 @@
   "status": "active"
  },
  {
-  "band": "7-14",
+  "band": "14-30",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-12-17T17:04:58.872Z",
@@ -2478,8 +2478,8 @@
   "last_seen": "2026-12-17T17:21:42.084Z",
   "last_sighting": "2026-12-17T17:21:42.084Z",
   "name": "STARSHIELD USA 477",
-  "p68_s": 0.847,
-  "p95_s": 2.018,
+  "p68_s": 1.116,
+  "p95_s": 2.997,
   "published": true,
   "set_id": "97697f5bfea5",
   "slot": [
@@ -2712,7 +2712,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": -2.712,
   "fix": "2026-12-28T16:55:43.493Z",
@@ -2724,8 +2724,8 @@
   "last_seen": "2026-12-28T16:56:20.028Z",
   "last_sighting": "2026-12-28T16:56:20.028Z",
   "name": "STARSHIELD USA 490",
-  "p68_s": 0.511,
-  "p95_s": 1.248,
+  "p68_s": 0.739,
+  "p95_s": 2.314,
   "published": true,
   "set_id": "5c63abc8bec8",
   "slot": [
@@ -3330,7 +3330,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": -3.305,
   "fix": "2026-12-28T17:06:35.996Z",
@@ -3341,8 +3341,8 @@
   "last_seen": "2026-12-28T17:06:35.996Z",
   "last_sighting": "2026-12-28T17:06:35.996Z",
   "name": "STARSHIELD UNID 80004",
-  "p68_s": 0.511,
-  "p95_s": 1.248,
+  "p68_s": 0.739,
+  "p95_s": 2.314,
   "published": true,
   "set_id": "08d285927dc0",
   "slot": [
@@ -4166,7 +4166,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": 2.545,
   "fix": "2026-12-28T17:49:43.305Z",
@@ -4177,8 +4177,8 @@
   "last_seen": "2026-12-28T17:49:43.305Z",
   "last_sighting": "2026-12-28T17:49:43.305Z",
   "name": "STARSHIELD UNID 80052",
-  "p68_s": 0.511,
-  "p95_s": 1.248,
+  "p68_s": 0.739,
+  "p95_s": 2.314,
   "published": true,
   "set_id": "90f40f1a0243",
   "slot": [
@@ -4901,7 +4901,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": -1.241,
   "fix": "2026-12-28T17:32:44.742Z",
@@ -4912,8 +4912,8 @@
   "last_seen": "2026-12-28T17:32:44.742Z",
   "last_sighting": "2026-12-28T17:32:44.742Z",
   "name": "STARSHIELD UNID 80090",
-  "p68_s": 0.511,
-  "p95_s": 1.248,
+  "p68_s": 0.739,
+  "p95_s": 2.314,
   "published": true,
   "set_id": "6c2bbfa5db69",
   "slot": [
@@ -4923,7 +4923,7 @@
   "status": "active"
  },
  {
-  "band": "0-3",
+  "band": "3-7",
   "class": "operational",
   "delta_s": 0.213,
   "fix": "2026-12-28T17:36:04.991Z",
@@ -4934,8 +4934,8 @@
   "last_seen": "2026-12-28T17:36:04.991Z",
   "last_sighting": "2026-12-28T17:36:04.991Z",
   "name": "STARSHIELD UNID 80091",
-  "p68_s": 0.511,
-  "p95_s": 1.248,
+  "p68_s": 0.739,
+  "p95_s": 2.314,
   "published": true,
   "set_id": "873233ed851a",
   "slot": [
