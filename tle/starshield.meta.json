@@ -96,16 +96,16 @@
    "stale": 31
   },
   "operational": {
-   "active": 239,
+   "active": 238,
    "retired": 18,
-   "stale": 7
+   "stale": 8
   },
   "published": 246
  },
- "generated": "2027-01-01T02:48:02.166Z",
+ "generated": "2027-01-01T04:47:48.895Z",
  "schema": 1,
  "sources": {
-  "mccants": "2027-01-01T02:47:38.441Z",
+  "mccants": "2027-01-01T04:47:25.592Z",
   "satcat": "2026-12-31T16:47:26.037Z",
   "seesat": "2026-12-31T22:47:40.793Z"
  }
