@@ -4168,8 +4168,8 @@
  {
   "band": "3-7",
   "class": "operational",
-  "delta_s": 2.545,
-  "fix": "2026-12-28T17:49:43.305Z",
+  "delta_s": 0.0,
+  "fix": "2026-12-28T17:33:24.650Z",
   "id": 80052,
   "labels": [
    "99134"
@@ -4180,7 +4180,7 @@
   "p68_s": 0.739,
   "p95_s": 2.314,
   "published": true,
-  "set_id": "90f40f1a0243",
+  "set_id": "0605a51e3a9a",
   "slot": [
    2,
    1
@@ -4300,8 +4300,8 @@
  {
   "band": "0-3",
   "class": "operational",
-  "delta_s": -0.197,
-  "fix": "2026-12-29T17:24:51.039Z",
+  "delta_s": 0.0,
+  "fix": "2026-12-29T17:08:05.934Z",
   "id": 80059,
   "labels": [
    "99142"
@@ -4312,7 +4312,7 @@
   "p68_s": 0.511,
   "p95_s": 1.248,
   "published": true,
-  "set_id": "4e8a198dcf31",
+  "set_id": "7bb35fdd4193",
   "slot": [
    2,
    10
@@ -4903,8 +4903,8 @@
  {
   "band": "3-7",
   "class": "operational",
-  "delta_s": -1.241,
-  "fix": "2026-12-28T17:32:44.742Z",
+  "delta_s": 0.0,
+  "fix": "2026-12-28T17:01:19.980Z",
   "id": 80090,
   "labels": [
    "99200"
@@ -4915,7 +4915,7 @@
   "p68_s": 0.739,
   "p95_s": 2.314,
   "published": true,
-  "set_id": "6c2bbfa5db69",
+  "set_id": "a8351ac3b2ee",
   "slot": [
    18,
    9
@@ -4925,8 +4925,8 @@
  {
   "band": "3-7",
   "class": "operational",
-  "delta_s": 0.213,
-  "fix": "2026-12-28T17:36:04.991Z",
+  "delta_s": 0.0,
+  "fix": "2026-12-28T17:04:33.497Z",
   "id": 80091,
   "labels": [
    "99201"
@@ -4937,7 +4937,7 @@
   "p68_s": 0.739,
   "p95_s": 2.314,
   "published": true,
-  "set_id": "873233ed851a",
+  "set_id": "48547d97fe26",
   "slot": [
    18,
    8
@@ -6589,6 +6589,28 @@
   "slot": [
    19,
    26
+  ],
+  "status": "active"
+ },
+ {
+  "band": "0-3",
+  "class": "operational",
+  "delta_s": 0.0,
+  "fix": "2026-12-29T16:50:40.568Z",
+  "id": 80171,
+  "labels": [
+   "99284"
+  ],
+  "last_seen": "2026-12-29T16:50:40.568Z",
+  "last_sighting": null,
+  "name": "STARSHIELD UNID 80171",
+  "p68_s": 0.511,
+  "p95_s": 1.248,
+  "published": true,
+  "set_id": "9ccc045fc832",
+  "slot": [
+   2,
+   15
   ],
   "status": "active"
  },
