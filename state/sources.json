@@ -645,9 +645,9 @@
   "mccants": {
    "etag": "\"527b-663b6731dbbb4\"",
    "labels": 275,
-   "last_attempt": "2026-12-31T22:47:40.793Z",
+   "last_attempt": "2027-01-01T00:56:53.892Z",
    "last_modified": "Mon, 28 Dec 2026 19:12:06 GMT",
-   "last_ok": "2026-12-31T22:47:40.793Z"
+   "last_ok": "2027-01-01T00:56:53.892Z"
   },
   "satcat": {
    "etag": "\"88decf1fa98dd1:0\"",
@@ -656,7 +656,7 @@
    "last_ok": "2026-12-31T16:47:26.037Z"
   },
   "seesat": {
-   "last_attempt": "2026-12-31T22:47:40.793Z",
+   "last_attempt": "2027-01-01T00:56:53.892Z",
    "last_ok": "2026-12-31T22:47:40.793Z"
   }
  }
