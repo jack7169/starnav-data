@@ -646,11 +646,11 @@
  },
  "sources": {
   "mccants": {
-   "etag": "\"52bb-663fe5d0ddc26\"",
-   "labels": 277,
-   "last_attempt": "2027-01-02T04:47:51.524Z",
-   "last_modified": "Fri, 01 Jan 2027 08:59:54 GMT",
-   "last_ok": "2027-01-02T04:47:51.524Z"
+   "etag": "\"52e2-6640ff7aeef32\"",
+   "labels": 278,
+   "last_attempt": "2027-01-02T06:47:38.021Z",
+   "last_modified": "Sat, 02 Jan 2027 06:00:02 GMT",
+   "last_ok": "2027-01-02T06:47:38.021Z"
   },
   "satcat": {
    "etag": "\"bdbf09a6199dd1:0\"",
@@ -659,8 +659,8 @@
    "last_ok": "2027-01-01T12:47:46.984Z"
   },
   "seesat": {
-   "last_attempt": "2027-01-02T04:47:51.524Z",
-   "last_ok": "2027-01-02T04:47:51.524Z"
+   "last_attempt": "2027-01-02T06:47:38.021Z",
+   "last_ok": "2027-01-02T06:47:38.021Z"
   }
  }
 }
