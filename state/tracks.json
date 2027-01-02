@@ -6615,6 +6615,28 @@
   "status": "active"
  },
  {
+  "band": "0-3",
+  "class": "operational",
+  "delta_s": 0.0,
+  "fix": "2026-12-31T16:55:39.177Z",
+  "id": 80172,
+  "labels": [
+   "99285"
+  ],
+  "last_seen": "2026-12-31T16:55:39.177Z",
+  "last_sighting": null,
+  "name": "STARSHIELD UNID 80172",
+  "p68_s": 0.511,
+  "p95_s": 1.248,
+  "published": true,
+  "set_id": "1fdeb99eac53",
+  "slot": [
+   19,
+   14
+  ],
+  "status": "active"
+ },
+ {
   "band": "30-60",
   "class": "operational",
   "delta_s": 0.0,
