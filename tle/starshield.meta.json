@@ -91,9 +91,9 @@
  },
  "counts": {
   "low": {
-   "active": 15,
+   "active": 14,
    "retired": 5,
-   "stale": 31
+   "stale": 32
   },
   "operational": {
    "active": 240,
@@ -102,11 +102,11 @@
   },
   "published": 248
  },
- "generated": "2027-01-02T02:48:31.029Z",
+ "generated": "2027-01-02T04:48:16.654Z",
  "schema": 1,
  "sources": {
-  "mccants": "2027-01-02T02:48:06.174Z",
+  "mccants": "2027-01-02T04:47:51.524Z",
   "satcat": "2027-01-01T12:47:46.984Z",
-  "seesat": "2027-01-02T02:48:06.174Z"
+  "seesat": "2027-01-02T04:47:51.524Z"
  }
 }

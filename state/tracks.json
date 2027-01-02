@@ -4144,7 +4144,7 @@
   "status": "active"
  },
  {
-  "band": "30-60",
+  "band": "60+",
   "class": "operational",
   "delta_s": 0.0,
   "fix": "2026-11-03T04:27:27.484Z",
@@ -4155,8 +4155,8 @@
   "last_seen": "2026-11-03T04:44:09.868Z",
   "last_sighting": "2026-11-03T04:44:09.868Z",
   "name": "STARSHIELD UNID 80051",
-  "p68_s": 1.433,
-  "p95_s": 3.375,
+  "p68_s": 1.921,
+  "p95_s": 3.622,
   "published": true,
   "set_id": "3227f1e68611",
   "slot": [
@@ -5705,7 +5705,7 @@
   "published": false,
   "set_id": "306ba9506764",
   "slot": null,
-  "status": "active"
+  "status": "stale"
  },
  {
   "band": "30-60",
