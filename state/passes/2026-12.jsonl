@@ -162,6 +162,7 @@
 {"digest":null,"id":"9926-90002-20261229T170729","label":"90002","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-29T17:07:29.796Z","station":"9926","track":null}
 {"digest":"3a9f9e8d75c3","id":"9926-99142-20261229T172451","label":"99142","n":2,"posted":"2026-12-30T09:34:22Z","reason":"associated","reductions":{"4e8a198dcf31":{"dt_s":-0.197,"n":2,"range_km":828.1,"scatter_s":0.039,"xt_km":1.737}},"start":"2026-12-29T17:24:51.039Z","station":"9926","track":80059}
 {"digest":null,"id":"9926-26907-20261231T063448","label":"26907","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T06:34:48.706Z","station":"9926","track":null}
+{"digest":"781845e209f5","id":"0794-99062-20261231T165846","label":"99062","n":3,"posted":"2027-01-02T19:19:47Z","reason":"associated","reductions":{"ab7ed3e32839":{"dt_s":-0.533,"n":3,"range_km":810.9,"scatter_s":0.002,"xt_km":0.468}},"start":"2026-12-31T16:58:46.980Z","station":"0794","track":80010}
 {"digest":null,"id":"9926-90003-20261231T172105","label":"90003","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:21:05.081Z","station":"9926","track":null}
 {"digest":null,"id":"9926-90005-20261231T172331","label":"90005","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:23:31.600Z","station":"9926","track":null}
 {"digest":null,"id":"9926-90006-20261231T172441","label":"90006","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:24:41.321Z","station":"9926","track":null}
@@ -170,3 +171,5 @@
 {"digest":null,"id":"9926-90009-20261231T172719","label":"90009","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:27:19.656Z","station":"9926","track":null}
 {"digest":null,"id":"9926-90010-20261231T172840","label":"90010","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:28:40.138Z","station":"9926","track":null}
 {"digest":null,"id":"9926-90011-20261231T173000","label":"90011","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T17:30:00.768Z","station":"9926","track":null}
+{"digest":"4af39335848b","id":"0794-99087-20261231T181611","label":"99087","n":4,"posted":"2027-01-02T19:19:47Z","reason":"associated","reductions":{"e307283909f2":{"dt_s":0.387,"n":4,"range_km":832.0,"scatter_s":0.036,"xt_km":1.809}},"start":"2026-12-31T18:16:11.397Z","station":"0794","track":80019}
+{"digest":null,"id":"0794-35937-20261231T184122","label":"35937","n":null,"posted":null,"reason":"no-track","reductions":{},"start":"2026-12-31T18:41:22.101Z","station":"0794","track":null}

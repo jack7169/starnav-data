@@ -57,3 +57,5 @@
 {"class":"operational","err_base_s":0.315,"err_s":0.236,"gap_d":31.021,"group_start":"2026-12-28T17:36:04.991Z","pass_id":"0794-99201-20261228T173604","posted":"2026-12-29T20:35:50Z","station":"0794","track":80091,"xt_km":2.203}
 {"class":"operational","err_base_s":2.647,"err_s":2.565,"gap_d":71.967,"group_start":"2026-12-28T17:49:43.305Z","pass_id":"0794-99134-20261228T174943","posted":"2026-12-29T20:35:50Z","station":"0794","track":80052,"xt_km":0.207}
 {"class":"operational","err_base_s":-0.197,"err_s":-0.197,"gap_d":76.913,"group_start":"2026-12-29T17:24:51.039Z","pass_id":"9926-99142-20261229T172451","posted":"2026-12-30T09:34:22Z","station":"9926","track":80059,"xt_km":1.737}
+{"class":"operational","err_base_s":-0.533,"err_s":-0.635,"gap_d":36.969,"group_start":"2026-12-31T16:58:46.980Z","pass_id":"0794-99062-20261231T165846","posted":"2027-01-02T19:19:47Z","station":"0794","track":80010,"xt_km":0.468}
+{"class":"operational","err_base_s":0.387,"err_s":0.285,"gap_d":20.507,"group_start":"2026-12-31T18:16:11.397Z","pass_id":"0794-99087-20261231T181611","posted":"2027-01-02T19:19:47Z","station":"0794","track":80019,"xt_km":1.809}
